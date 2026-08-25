@@ -1,0 +1,43 @@
+{
+  "source_zip": "C:/Users/PGD SE7/Downloads/FiscalizAnatel_Parte_0/FiscalizAnatel/data/raw/anatel/prestadoras_servicos_telecomunicacoes.zip",
+  "source_sha256": "1e3486ae936b1389328e8ae314a1dccfd541d33e8d30164d2a42d5d419eff405",
+  "source_member": "prestadoras_servicos_telecomunicacoes.csv",
+  "filter": {
+    "column": "Código e Nome do Serviço da Notificação",
+    "service_code": "045"
+  },
+  "counts": {
+    "input_rows": 274631,
+    "scm_rows": 20776,
+    "scm_non_cnpj_rows_excluded": 0,
+    "scm_invalid_cnpj_rows_excluded": 0,
+    "exact_duplicates_removed": 45,
+    "output_rows": 20731,
+    "output_distinct_cnpj": 20383
+  },
+  "missing_source_columns": {
+    "situation": true,
+    "act": true
+  },
+  "source_schema_notes": {
+    "municipality_columns": "A fonte escreve 'Munícipio'; nomes preservados no contrato."
+  },
+  "duplicate_rule": "Remove somente linhas idênticas em todos os campos de saída e proveniência.",
+  "personal_data_minimization": "Endereço, CEP, telefone e e-mail não são exportados.",
+  "output_missing_counts": {
+    "is_missing_situation": 20731,
+    "is_missing_act": 20731,
+    "is_missing_grant_date": 0,
+    "is_missing_notification_date": 0,
+    "is_missing_trade_name": 0,
+    "is_missing_entity_type": 0,
+    "is_missing_grant_type": 0,
+    "is_missing_grant_fistel": 0,
+    "is_missing_grant_process": 0,
+    "is_missing_notification_fistel": 0,
+    "is_missing_notification_process": 0,
+    "is_missing_headquarters_municipality_code": 0,
+    "is_missing_headquarters_municipality_name": 0,
+    "is_missing_headquarters_state": 0
+  }
+}

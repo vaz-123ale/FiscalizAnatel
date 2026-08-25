@@ -1,0 +1,101 @@
+[
+  {
+    "fixture_id": "A_coerente",
+    "synthetic": true,
+    "company_name": "Empresa Fictícia Alfa Telecom",
+    "cnpj": "00.000.000/0000-00",
+    "cnpj_is_intentionally_invalid": true,
+    "documentation_asn": null,
+    "documentation_prefix": null,
+    "context": {
+      "authorization_found": true,
+      "usable_identity": true,
+      "identity_conflict": false,
+      "latest_access_month": "2026-06-01",
+      "source_latest_month": "2026-06-01",
+      "access_month_count": 18,
+      "access_gap_count": 0,
+      "technical_source_available": false,
+      "asn_found": null,
+      "technical_resources_found": null
+    },
+    "expected_class": "apparent_conformity"
+  },
+  {
+    "fixture_id": "B_corrigivel",
+    "synthetic": true,
+    "company_name": "Empresa Fictícia Beta Conectividade",
+    "cnpj": "11.111.111/1111-11",
+    "cnpj_is_intentionally_invalid": true,
+    "documentation_asn": null,
+    "documentation_prefix": null,
+    "context": {
+      "authorization_found": true,
+      "usable_identity": true,
+      "identity_conflict": false,
+      "latest_access_month": "2025-12-01",
+      "source_latest_month": "2026-06-01",
+      "access_month_count": 18,
+      "access_gap_count": 0,
+      "technical_source_available": false,
+      "asn_found": null,
+      "technical_resources_found": null,
+      "objective_correctable_issue": true
+    },
+    "expected_class": "requires_regularization"
+  },
+  {
+    "fixture_id": "C_combinado",
+    "synthetic": true,
+    "company_name": "Empresa Fictícia Gama Redes",
+    "cnpj": "22.222.222/2222-22",
+    "cnpj_is_intentionally_invalid": true,
+    "documentation_asn": "AS64496",
+    "asn_is_documentation_reserved": true,
+    "documentation_prefix": "192.0.2.0/24",
+    "prefix_is_documentation_reserved": true,
+    "context": {
+      "authorization_found": false,
+      "usable_identity": true,
+      "identity_conflict": false,
+      "latest_access_month": "2026-06-01",
+      "source_latest_month": "2026-06-01",
+      "access_month_count": 18,
+      "access_gap_count": 0,
+      "technical_source_available": true,
+      "asn_found": true,
+      "technical_resources_found": true,
+      "technical_persistent_signal": true,
+      "alternatives_resolved": true,
+      "independent_persistent_signal_count": 2
+    },
+    "expected_class": "high_risk_for_verification"
+  },
+  {
+    "fixture_id": "D_ambiguo",
+    "synthetic": true,
+    "company_name": "Empresa Fictícia Delta Internet",
+    "similar_name": "Empresa Fictícia Delta Serviços",
+    "cnpj": "33.333.333/3333-33",
+    "cnpj_is_intentionally_invalid": true,
+    "documentation_asn": "AS64497",
+    "asn_is_documentation_reserved": true,
+    "asn_belongs_to_third_party": true,
+    "documentation_prefix": "198.51.100.0/24",
+    "prefix_is_documentation_reserved": true,
+    "context": {
+      "authorization_found": false,
+      "usable_identity": false,
+      "identity_conflict": false,
+      "latest_access_month": null,
+      "source_latest_month": "2026-06-01",
+      "access_month_count": 0,
+      "access_gap_count": 0,
+      "technical_source_available": true,
+      "asn_found": false,
+      "technical_resources_found": false,
+      "unresolved_alternatives": true
+    },
+    "expected_class": "inconclusive"
+  }
+]

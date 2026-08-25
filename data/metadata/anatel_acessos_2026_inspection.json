@@ -1,0 +1,46 @@
+{
+  "member": "Acessos_Banda_Larga_Fixa_2026.csv",
+  "fieldnames": [
+    "Ano",
+    "Mês",
+    "Grupo Econômico",
+    "Empresa",
+    "CNPJ",
+    "Porte da Prestadora",
+    "UF",
+    "Município",
+    "Código IBGE Município",
+    "Faixa de Velocidade",
+    "Velocidade",
+    "Tecnologia",
+    "Meio de Acesso",
+    "Tipo de Pessoa",
+    "Tipo de Produto",
+    "Acessos"
+  ],
+  "rows": 4154103,
+  "unique_cnpjs": 11744,
+  "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "accesses": 339886848,
+  "mvp_municipalities": {
+    "3303500": {
+      "name": "Nova Iguaçu",
+      "rows": 5582,
+      "accesses": 716631,
+      "unique_cnpjs": 114
+    },
+    "3304557": {
+      "name": "Rio de Janeiro",
+      "rows": 26535,
+      "accesses": 11048261,
+      "unique_cnpjs": 505
+    }
+  }
+}

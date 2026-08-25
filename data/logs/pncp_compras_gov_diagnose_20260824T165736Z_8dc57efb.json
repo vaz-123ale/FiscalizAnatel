@@ -1,0 +1,20 @@
+{
+  "run_id": "compras-gov-run:cdfa97e8-9e75-47f8-97d9-c1f48dc57efb",
+  "action": "compras_gov_diagnose",
+  "status": "success",
+  "source": "Compras.gov.br – Dados Abertos",
+  "availability": [
+    {
+      "kind": "purchases",
+      "url": "https://repositorio.dados.gov.br/seges/comprasgov/diario/2026/01/26/comprasGOV-diario-VW_FT_PNCP_COMPRA-2026-01-26.csv",
+      "status": 206,
+      "content_range": "bytes 0-0/1032384"
+    },
+    {
+      "kind": "results",
+      "url": "https://repositorio.dados.gov.br/seges/comprasgov/diario/2026/01/26/comprasGOV-diario-VW_DM_PNCP_ITEM_RESULTADO-2026-01-26.csv",
+      "status": 206,
+      "content_range": "bytes 0-0/2739268"
+    }
+  ]
+}

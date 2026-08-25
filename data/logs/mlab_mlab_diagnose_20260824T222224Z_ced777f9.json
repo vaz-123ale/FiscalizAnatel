@@ -1,0 +1,45 @@
+{
+  "run_id": "mlab-run:cc16a10e-c67a-4e9f-9348-f264ced777f9",
+  "action": "mlab_diagnose",
+  "state": "mlab_group_access_required",
+  "billing_project": "focus-archway-461422-u8",
+  "steps": [
+    {
+      "name": "google_cloud_sdk_installed",
+      "ok": true,
+      "detail": "gcloud=C:\\Users\\PGD SE7\\AppData\\Local\\Google\\Cloud SDK\\google-cloud-sdk\\bin\\gcloud.CMD; bq=C:\\Users\\PGD SE7\\AppData\\Local\\Google\\Cloud SDK\\google-cloud-sdk\\bin\\bq.CMD"
+    },
+    {
+      "name": "gcloud_account_active",
+      "ok": true,
+      "detail": "alessandra.mestradoime@gmail.com"
+    },
+    {
+      "name": "application_default_credentials",
+      "ok": true,
+      "detail": "C:\\Users\\PGD SE7\\AppData\\Roaming\\gcloud\\application_default_credentials.json"
+    },
+    {
+      "name": "project_accessible",
+      "ok": true,
+      "detail": "{\n  \"createTime\": \"2025-05-30T22:18:49.887004Z\",\n  \"lifecycleState\": \"ACTIVE\",\n  \"name\": \"My First Project\",\n  \"projectId\": \"focus-archway-461422-u8\",\n  \"projectNumber\": \"492770249246\"\n}\n"
+    },
+    {
+      "name": "bigquery_api_reachable",
+      "ok": true,
+      "detail": "Query successfully validated. Assuming the tables are not modified, running this query will process 0 bytes of data.\n"
+    },
+    {
+      "name": "schema_available",
+      "ok": false,
+      "detail": "BigQuery error in show operation: Access Denied: Table measurement-\nlab:ndt.unified_downloads: Permission bigquery.tables.get denied on table\nmeasurement-lab:ndt.unified_downloads (or it may not exist).\n"
+    }
+  ],
+  "next_action": {
+    "reason": "A conta autenticada não pertence ao grupo M-Lab Discuss, exigido pela documentação oficial para consultar measurement-lab.ndt.",
+    "url": "https://groups.google.com/a/measurementlab.net/g/discuss",
+    "after_joining": "gcloud config set project measurement-lab"
+  },
+  "estimated_bytes": null,
+  "connector": "mlab"
+}

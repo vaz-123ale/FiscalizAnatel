@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-08-24T23:04:22.689268+00:00",
+  "status": "preliminary",
+  "classifier_metrics": null,
+  "inter_reviewer_agreement": null,
+  "time_study_metrics": null,
+  "completeness_metrics": null,
+  "limitations": [
+    "Resultados refletem apenas as linhas efetivamente revisadas e cronometradas.",
+    "Ausência de segundo revisor impede inferência de concordância.",
+    "Nenhuma economia é extrapolada para fora da amostra pareada."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-08-25T00:19:19.385710+00:00",
+  "source_zip_sha256": "78cd99f19a00c6ccc4fccd3ee4299bfed60b6ab7540b4c097a7ea2e05d80b6cb",
+  "scope": [
+    "Rio de Janeiro",
+    "Nova Iguaçu"
+  ],
+  "recent_cutoff": "2025-06-01",
+  "stations_in_scope": 97,
+  "unique_cnpjs_in_scope": 69,
+  "by_row": {
+    "historical_or_inconclusive": 87,
+    "infrastructure_and_access_declared": 8,
+    "infrastructure_without_municipal_access": 2
+  },
+  "by_unique_cnpj": {
+    "historical_or_inconclusive": 67,
+    "infrastructure_without_municipal_access": 1,
+    "infrastructure_and_access_declared": 1
+  },
+  "output_csv": "data\\processed\\anatel_estacoes_licenciadas_rj_cruzamento.csv",
+  "limitation": "Infraestrutura não comprova cliente, prestação atual de serviço ou irregularidade. Correspondência somente por CNPJ completo exato."
+}

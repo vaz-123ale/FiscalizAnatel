@@ -1,0 +1,4 @@
+id_compra,ni_fornecedor,nome_razao_social_fornecedor,numero_controle_PNCP_compra,data_resultado_pncp
+fixture-1,11111111000111,PROVEDOR FICTÍCIO UM LTDA,FICTICIO-1,2026-01-26
+fixture-2,22222222000122,COMÉRCIO FICTÍCIO DOIS LTDA,FICTICIO-2,2026-01-26
+fixture-3,33333333000133,PLATAFORMA FICTÍCIA TRÊS LTDA,FICTICIO-3,2026-01-26

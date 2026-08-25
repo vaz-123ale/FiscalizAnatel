@@ -1,0 +1,28 @@
+id: ibge_localidades
+mantenedor: IBGE
+url: https://servicodados.ibge.gov.br/api/v1/localidades/estados/RJ/municipios
+coleta_utc: 2026-08-24T03:16:19Z
+arquivo_bruto: data/raw/ibge/municipios_rj.json
+tamanho_bytes: 43116
+sha256: 9259126C654F7825FE7228A8070BB1775B4A5F6F283EA2B33738C588C6991C12
+http_status: 200
+versao_api: não declarada
+licenca:
+  status: clara
+  condicao: dados públicos do IBGE com atribuição da fonte
+formato:
+  tipo: JSON
+  encoding: UTF-8
+  registros: 92
+campos_confirmados:
+  - id
+  - nome
+  - microrregiao
+  - mesorregiao
+  - regiao-imediata
+  - regiao-intermediaria
+inspecao:
+  status: aprovada
+ressalvas:
+  - A API não informa uma versão ou instante de vigência no payload.
+  - A fonte valida códigos e nomes; não é evidência regulatória.

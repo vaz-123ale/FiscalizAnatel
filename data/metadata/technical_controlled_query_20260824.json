@@ -1,0 +1,42 @@
+{
+  "resource": "AS22548",
+  "purpose": "controlled public institutional resource test",
+  "rdap": {
+    "resource_type": "asn",
+    "prefix": "22548",
+    "asn": "22548",
+    "organization": "ASN22548",
+    "country": "BR",
+    "source": "https://rdap.registro.br",
+    "queried_at": "2026-08-24T18:29:18.033899+00:00",
+    "cache": "miss",
+    "cache_until": "2026-08-25T18:29:18.033899+00:00",
+    "sanitized_response_hash": "44c95eb8ea145d7948af414357f14a9b9741cd027be20c0b2efd86b186f255ac",
+    "limitations": "Titularidade do recurso não prova prestador varejista, cobertura ou município."
+  },
+  "ripestat": {
+    "endpoint": "as-overview",
+    "resource": "AS22548",
+    "data": {
+      "type": "as",
+      "resource": "22548",
+      "block": {
+        "resource": "21504-23455",
+        "desc": "Assigned by ARIN",
+        "name": "IANA 16-bit Autonomous System (AS) Numbers Registry"
+      },
+      "holder": "AS22548 - Nucleo de Inf. e Coord. do Ponto BR - NIC.BR",
+      "announced": true,
+      "query_starttime": "2026-08-24T08:00:00",
+      "query_endtime": "2026-08-24T08:00:00"
+    },
+    "source": "RIPEstat Data API",
+    "queried_at": "2026-08-24T18:29:19.042233+00:00",
+    "cache": "miss",
+    "cache_until": "2026-08-25T18:29:19.042233+00:00",
+    "methodology": "Consulta unitária acionada explicitamente; sem inferência territorial.",
+    "limitations": "BGP indica roteamento observado, não identidade varejista nem cobertura municipal."
+  },
+  "full_ip_persisted": false,
+  "interpretation": "Registered holder and BGP overview are distinct from retail provider identity and municipal coverage."
+}

@@ -1,0 +1,4 @@
+id_compra,objeto_compra,numero_controle_PNCP,orgao_entidade_cnpj,orgao_entidade_razao_social,unidade_orgao_codigo_unidade,unidade_orgao_nome_unidade,unidade_orgao_uf_sigla,unidade_orgao_municipio_nome,unidade_orgao_codigo_ibge,data_publicacao_pncp,processo,link_sistema_origem
+fixture-1,Serviço continuado de internet por link dedicado,FICTICIO-1,00000000000000,ÓRGÃO FICTÍCIO,001,UNIDADE FICTÍCIA,RJ,NOVA IGUAÇU,3303500,2026-01-26,PROC-FICTICIO-1,https://www.gov.br/compras/pt-br
+fixture-2,Aquisição isolada de roteador para laboratório,FICTICIO-2,00000000000000,ÓRGÃO FICTÍCIO,001,UNIDADE FICTÍCIA,RJ,RIO DE JANEIRO,3304557,2026-01-26,PROC-FICTICIO-2,https://www.gov.br/compras/pt-br
+fixture-3,Assinatura de plataforma digital Soluções para Internet,FICTICIO-3,00000000000000,ÓRGÃO FICTÍCIO,001,UNIDADE FICTÍCIA,RJ,RIO DE JANEIRO,3304557,2026-01-26,PROC-FICTICIO-3,https://www.gov.br/compras/pt-br

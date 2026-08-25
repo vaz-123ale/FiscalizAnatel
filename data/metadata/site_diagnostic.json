@@ -1,0 +1,368 @@
+{
+  "registered_page_count": 16,
+  "menu_page_count": 14,
+  "contextual_page_count": 2,
+  "unregistered_files": [
+    "app_pages/metrics.py",
+    "app_pages/review.py"
+  ],
+  "missing_files": [],
+  "results": [
+    {
+      "mode": "real",
+      "page": "Central",
+      "path": "app_pages/home.py",
+      "menu": true,
+      "group": "Operação",
+      "elapsed_ms": 1944.76,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Mudanças e alertas",
+      "path": "app_pages/changes.py",
+      "menu": true,
+      "group": "Operação",
+      "elapsed_ms": 304.53,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Fila de triagem",
+      "path": "app_pages/queue.py",
+      "menu": true,
+      "group": "Operação",
+      "elapsed_ms": 251.51,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Radar externo",
+      "path": "app_pages/radar.py",
+      "menu": true,
+      "group": "Investigação",
+      "elapsed_ms": 847.2,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Dossiê do caso",
+      "path": "app_pages/dossier.py",
+      "menu": true,
+      "group": "Investigação",
+      "elapsed_ms": 408.53,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Grafo de vínculos",
+      "path": "app_pages/graph.py",
+      "menu": true,
+      "group": "Investigação",
+      "elapsed_ms": 953.58,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Copiloto",
+      "path": "app_pages/copilot.py",
+      "menu": true,
+      "group": "Investigação",
+      "elapsed_ms": 253.9,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Busca",
+      "path": "app_pages/search.py",
+      "menu": true,
+      "group": "Investigação",
+      "elapsed_ms": 268.72,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Registrar observação",
+      "path": "app_pages/citizen_observation.py",
+      "menu": true,
+      "group": "Colaboração",
+      "elapsed_ms": 256.63,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Moderação",
+      "path": "app_pages/citizen_moderation.py",
+      "menu": true,
+      "group": "Governança",
+      "elapsed_ms": 245.89,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Regularização",
+      "path": "app_pages/regularization.py",
+      "menu": true,
+      "group": "Governança",
+      "elapsed_ms": 234.38,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Impacto",
+      "path": "app_pages/impact.py",
+      "menu": true,
+      "group": "Governança",
+      "elapsed_ms": 362.44,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Metodologia",
+      "path": "app_pages/classification.py",
+      "menu": true,
+      "group": "Governança",
+      "elapsed_ms": 255.78,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Fontes e auditoria",
+      "path": "app_pages/sources.py",
+      "menu": true,
+      "group": "Governança",
+      "elapsed_ms": 331.16,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Perfil da prestadora",
+      "path": "app_pages/profile.py",
+      "menu": false,
+      "group": "Contextual",
+      "elapsed_ms": 301.01,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "real",
+      "page": "Mapa",
+      "path": "app_pages/map.py",
+      "menu": false,
+      "group": "Contextual",
+      "elapsed_ms": 1626.4,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Central",
+      "path": "app_pages/home.py",
+      "menu": true,
+      "group": "Operação",
+      "elapsed_ms": 818.92,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Mudanças e alertas",
+      "path": "app_pages/changes.py",
+      "menu": true,
+      "group": "Operação",
+      "elapsed_ms": 228.24,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Fila de triagem",
+      "path": "app_pages/queue.py",
+      "menu": true,
+      "group": "Operação",
+      "elapsed_ms": 207.16,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Radar externo",
+      "path": "app_pages/radar.py",
+      "menu": true,
+      "group": "Investigação",
+      "elapsed_ms": 563.17,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Dossiê do caso",
+      "path": "app_pages/dossier.py",
+      "menu": true,
+      "group": "Investigação",
+      "elapsed_ms": 250.95,
+      "exceptions": [],
+      "errors": [
+        "DEMONSTRAÇÃO · CASO TOTALMENTE SINTÉTICO"
+      ],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Grafo de vínculos",
+      "path": "app_pages/graph.py",
+      "menu": true,
+      "group": "Investigação",
+      "elapsed_ms": 380.7,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Copiloto",
+      "path": "app_pages/copilot.py",
+      "menu": true,
+      "group": "Investigação",
+      "elapsed_ms": 209.26,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Busca",
+      "path": "app_pages/search.py",
+      "menu": true,
+      "group": "Investigação",
+      "elapsed_ms": 215.05,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Registrar observação",
+      "path": "app_pages/citizen_observation.py",
+      "menu": true,
+      "group": "Colaboração",
+      "elapsed_ms": 248.36,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Moderação",
+      "path": "app_pages/citizen_moderation.py",
+      "menu": true,
+      "group": "Governança",
+      "elapsed_ms": 217.07,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Regularização",
+      "path": "app_pages/regularization.py",
+      "menu": true,
+      "group": "Governança",
+      "elapsed_ms": 201.36,
+      "exceptions": [],
+      "errors": [
+        "DEMONSTRAÇÃO — orientação simulada; não protocolar."
+      ],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Impacto",
+      "path": "app_pages/impact.py",
+      "menu": true,
+      "group": "Governança",
+      "elapsed_ms": 205.22,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Metodologia",
+      "path": "app_pages/classification.py",
+      "menu": true,
+      "group": "Governança",
+      "elapsed_ms": 203.72,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Fontes e auditoria",
+      "path": "app_pages/sources.py",
+      "menu": true,
+      "group": "Governança",
+      "elapsed_ms": 342.04,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Perfil da prestadora",
+      "path": "app_pages/profile.py",
+      "menu": false,
+      "group": "Contextual",
+      "elapsed_ms": 198.48,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    },
+    {
+      "mode": "demo",
+      "page": "Mapa",
+      "path": "app_pages/map.py",
+      "menu": false,
+      "group": "Contextual",
+      "elapsed_ms": 1274.36,
+      "exceptions": [],
+      "errors": [],
+      "mojibake_visible": false
+    }
+  ]
+}

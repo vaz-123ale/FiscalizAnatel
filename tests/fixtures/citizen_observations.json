@@ -1,0 +1,11 @@
+[
+  {"case": "identity_confirmed", "brand": "Fibra Exemplo A", "cnpj": "11222333000181", "expected": "confirmada por CNPJ", "synthetic": true},
+  {"case": "brand_ambiguous", "brand": "Rede Exemplo", "cnpj": null, "expected": "ambígua", "synthetic": true},
+  {"case": "wholesale_ip", "resource": "192.0.2.1", "expected": "atacadista permanece distinto", "synthetic": true},
+  {"case": "domain_no_match", "domain": "example.invalid", "expected": "não localizada", "synthetic": true},
+  {"case": "cpf_blocked", "expected": "bloqueado", "synthetic": true},
+  {"case": "duplicate", "expected": "duplicado", "synthetic": true},
+  {"case": "out_of_scope", "expected": "fora do escopo", "synthetic": true},
+  {"case": "own_asn", "asn": 64496, "expected": "hipótese de recurso próprio", "synthetic": true},
+  {"case": "third_party_asn", "asn": 64497, "expected": "ASN de terceiro", "synthetic": true}
+]

@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0",
+  "sources": {
+    "anatel-acessos": {
+      "last_attempt": "2026-08-24T19:37:29.143418+00:00",
+      "consecutive_failures": 0,
+      "last_success": "2026-08-24T19:37:29.143418+00:00",
+      "last_error": null,
+      "next_attempt": null
+    },
+    "anatel-scm": {
+      "last_attempt": "2026-08-24T19:37:29.152464+00:00",
+      "consecutive_failures": 0,
+      "last_success": "2026-08-24T19:37:29.152464+00:00",
+      "last_error": null,
+      "next_attempt": null
+    },
+    "ibge": {
+      "last_attempt": "2026-08-24T19:37:29.177299+00:00",
+      "consecutive_failures": 0,
+      "last_success": "2026-08-24T19:37:29.177299+00:00",
+      "last_error": null,
+      "next_attempt": null
+    },
+    "retention": {
+      "last_attempt": "2026-08-24T19:37:29.192388+00:00",
+      "consecutive_failures": 0,
+      "last_success": "2026-08-24T19:37:29.192388+00:00",
+      "last_error": null,
+      "next_attempt": null
+    },
+    "integrity": {
+      "last_attempt": "2026-08-24T19:37:29.287872+00:00",
+      "consecutive_failures": 0,
+      "last_success": "2026-08-24T19:37:29.287872+00:00",
+      "last_error": null,
+      "next_attempt": null
+    },
+    "compras-gov": {
+      "last_attempt": "2026-08-24T19:38:03.461578+00:00",
+      "consecutive_failures": 0,
+      "last_success": "2026-08-24T19:38:03.463507+00:00",
+      "last_error": null,
+      "next_attempt": null
+    },
+    "anatel-postes": {
+      "last_attempt": "2026-08-24T19:38:06.946391+00:00",
+      "consecutive_failures": 0,
+      "last_success": "2026-08-24T19:38:06.946391+00:00",
+      "last_error": null,
+      "next_attempt": null
+    },
+    "pncp": {
+      "last_attempt": "2026-08-24T19:39:02.160458+00:00",
+      "consecutive_failures": 0,
+      "last_success": "2026-08-24T19:39:02.160458+00:00",
+      "last_error": null,
+      "next_attempt": null
+    }
+  }
+}

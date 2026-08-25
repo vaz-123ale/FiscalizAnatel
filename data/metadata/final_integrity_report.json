@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-08-25T00:32:13.297006+00:00",
+  "pipeline": {
+    "run_id": "verify-run:50bde4d2-4a3a-44cb-956e-ab4a4ea15a32",
+    "checked_at": "2026-08-25T00:32:12.972764+00:00",
+    "database_exists": true,
+    "processed_parquets": 14,
+    "raw_files": 13,
+    "tables": 19,
+    "orphan_evidence": 0,
+    "unknown_sources": 0,
+    "mixed_real_synthetic": 0,
+    "errors": [],
+    "status": "ok"
+  },
+  "findings": [
+    {
+      "check": "candidate_origin",
+      "violations": 0
+    },
+    {
+      "check": "missing_hash",
+      "violations": 0
+    },
+    {
+      "check": "impossible_date",
+      "violations": 0
+    },
+    {
+      "check": "citizen_territory_leak",
+      "violations": 0
+    },
+    {
+      "check": "forbidden_patterns:citizen_observations.sqlite3",
+      "violations": 0
+    }
+  ],
+  "status": "ok"
+}

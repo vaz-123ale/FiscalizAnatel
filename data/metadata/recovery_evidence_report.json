@@ -1,0 +1,197 @@
+{
+  "generated_at": "2026-08-24T23:20:00Z",
+  "generated_by": "sessão de recuperação empírica (Partes 1-8 do pedido)",
+  "scope": "Rio de Janeiro e Nova Iguaçu; apoio à decisão, sem efeito sancionatório",
+  "method_note": "Todos os números abaixo vêm de consultas diretas ao banco fiscalizanatel.duckdb ou de execuções reais registradas em data/logs/. Nenhum valor foi extraído de fixture ou estimado.",
+
+  "q1_mlab_realmente_consultado": {
+    "answer": "Sim, executado com sucesso após o usuário entrar no grupo M-Lab Discuss com a conta luanapiovin@gmail.com. A consulta agregada rodou de verdade no projeto measurement-lab (gratuito para membros do grupo).",
+    "state": "query_ready_and_executed",
+    "history": "O primeiro diagnóstico (evidence_file abaixo) bloqueou em mlab_group_access_required; após ingressar no grupo, a mesma conta obteve acesso ao dataset em minutos.",
+    "evidence_file_diagnose": "data/logs/mlab_mlab_diagnose_20260824T222224Z_ced777f9.json",
+    "evidence_sha256_diagnose": "2ea9ec620c1a3d3b8b02f239e5a2b8cc5223f7a62f404ae57f75be9fd376db8d",
+    "evidence_file_result": "data/metadata/operational_presence_probe.json",
+    "aggregated_csv_sha256": "e7d45f985a6ca0e95ebb08dd5d74b2962daf78af7710d3d8ae73eef1a4ebc305",
+    "billing_project_used": "measurement-lab",
+    "account_used": "luanapiovin@gmail.com",
+    "period": "últimos 30 dias (dry-run passou; 93/100 ASNs já acima do limiar, então 90 dias não foi necessário)",
+    "bug_found_and_fixed": "A consulta original (herdada de scripts/probe_operational_presence.py) filtrava por client.Geo.region, campo nulo neste schema. Corrigido para client.Geo.Subdivision1Name em src/fiscalizanatel/observability/mlab.py e no script.",
+    "bytes_processed_real": 1436970517304,
+    "bytes_billed_real": 1436970647552,
+    "billed_to": "measurement-lab (gratuito para o usuário, por ser membro do grupo)",
+    "measurements_received": 15217,
+    "unique_asns": 100,
+    "asns_above_threshold": 93,
+    "by_municipality": {
+      "Rio de Janeiro": {"measurements": 14108, "asns": 88},
+      "Nova Iguaçu": {"measurements": 1109, "asns": 12}
+    },
+    "identity_resolution": {
+      "answer": "Não realizada. internet_resource está vazia nesta base (0 linhas) — a mesma decisão de licença NIC.br já documentada no projeto (docs/fontes/analise-termos-nicbr.md) permanece o bloqueio; não é falta de tentativa.",
+      "exact_identities": 0,
+      "anatel_matches": 0,
+      "municipal_declarations": 0,
+      "observed_divergences": 0,
+      "note": "Não foi feita correspondência por nome de organização RDAP; isso violaria a regra de só aceitar CNPJ/identificador jurídico inequívoco."
+    }
+  },
+
+  "q2_simet_possui_identidade_de_prestador": {
+    "answer": "Não. A tabela exportável (CSV/XLS) do Mapa de Qualidade da Internet (qualidadedainternet.nic.br) foi inspecionada diretamente em navegador real.",
+    "classification": "B - VIÁVEL SOMENTE PARA TERRITÓRIO",
+    "real_fields_observed": [
+      "TERRITÓRIO", "CODIGO_IBGE", "NRO. ASN (contagem, não identificador)",
+      "MEDIANA LATÊNCIA (MS)", "MEDIANA PERDA DE PACOTES (%)",
+      "MEDIANA DOWNLOAD (MBIT/S)", "MEDIANA UPLOAD (MBIT/S)",
+      "MEDIANA JITTER UPLOAD (MS)", "MEDIANA JITTER DOWNLOAD (MS)",
+      "MEDIÇÕES EM V6 (%)"
+    ],
+    "reason": "NRO. ASN é uma contagem agregada por território, não uma lista de ASNs ou nomes de prestadoras. Nenhum campo de identidade jurídica está presente na exportação documentada.",
+    "not_attempted": "Raspagem de API interna não documentada (proibida pelo escopo)."
+  },
+
+  "q3_infraestrutura_publica_localizada": {
+    "answer": "Sim, localizada, baixada e cruzada nesta sessão.",
+    "dataset_found": "Outorga e Licenciamento - Estações Licenciadas (Anatel, base Mosaico)",
+    "catalog_url": "https://dados.gov.br/dados/conjuntos-dados/outorga-e-licenciamento---estaes-licenciadas",
+    "direct_download_url": "https://www.anatel.gov.br/dadosabertos/paineis_de_dados/outorga_e_licenciamento/estacoes_licenciadas.zip",
+    "license": "Creative Commons Attribution",
+    "format": "CSV dentro de zip (separador ';', utf-8-sig)",
+    "zip_sha256": "78cd99f19a00c6ccc4fccd3ee4299bfed60b6ab7540b4c097a7ea2e05d80b6cb",
+    "zip_size_bytes": 222145423,
+    "relevant_member": "Estacoes_Banda_Larga_Fixa.csv (único dos 13 arquivos do zip relevante para SCM; os demais somam dezenas de GB de outros serviços e não foram baixados)",
+    "rows_total_brasil": 7491,
+    "cross_reference_status": "executado via scripts/cross_reference_estacoes_licenciadas.py",
+    "cross_reference_scope": "97 estações, 69 CNPJs únicos, Rio de Janeiro (93) e Nova Iguaçu (4)",
+    "cross_reference_result_by_row": {
+      "historical_or_inconclusive": 87,
+      "infrastructure_and_access_declared": 8,
+      "infrastructure_without_municipal_access": 2,
+      "infrastructure_entity_not_found": 0,
+      "ambiguous_identity": 0,
+      "infrastructure_without_recent_access": 0
+    },
+    "cross_reference_result_by_unique_cnpj": {
+      "historical_or_inconclusive": 67,
+      "infrastructure_and_access_declared": 1,
+      "infrastructure_without_municipal_access": 1
+    },
+    "cross_reference_detail": {
+      "note": "87 de 97 estações (67 de 69 CNPJs) têm Status da Validade = 'Vencido' no snapshot Mosaico consultado — não é irregularidade, é expiração/atualização documental. Das 10 estações com licença Ativa (2 CNPJs), ambas foram localizadas na SCM.",
+      "case_infrastructure_and_access_declared": {
+        "cnpj": "07625852000113",
+        "name": "Telexperts Telecomunicações S.A.",
+        "municipality": "Rio de Janeiro"
+      },
+      "case_infrastructure_without_municipal_access": {
+        "cnpj": "07260812000115",
+        "name": "JF Soluções Informática LTDA",
+        "municipality": "Rio de Janeiro"
+      }
+    },
+    "output_files": [
+      "data/processed/anatel_estacoes_licenciadas_rj_cruzamento.csv",
+      "data/metadata/estacoes_licenciadas_cruzamento_report.json",
+      "data/metadata/sources/anatel_estacoes_licenciadas.yaml"
+    ],
+    "note_pagina_infraestrutura_govbr": "A página https://www.gov.br/anatel/pt-br/dados/infraestrutura está vazia (sem arquivos listados); o link real veio da API pública do catálogo dados.gov.br (https://dados.gov.br/api/publico/conjuntos-dados/...), não da página em si.",
+    "existing_related_crossing": {
+      "table": "pole_contract (Postes, já existente no projeto antes desta sessão)",
+      "total_records": 9546,
+      "distinct_holder_cnpj": 98,
+      "scm_match_true": 5870,
+      "scm_match_false": 3676,
+      "compras_gov_match_true": 4,
+      "territorial_status_not_determined": 9546,
+      "identity_status": {"confirmed": 5870, "insufficient": 2343, "not_located": 1259, "ambiguous": 74},
+      "note": "Cruzamento de Postes×SCM já existe e está 100% not_determined para território — infraestrutura não comprova cliente nem cobertura, conforme já documentado no projeto."
+    }
+  },
+
+  "q4_asns_ixbr_processados": {
+    "answer": 0,
+    "reason": "https://ix.br/particip/rj está inacessível desta rede — confirmado em duas tentativas distintas (início e fim da sessão), por dois clientes diferentes (curl e navegador real), sempre com timeout de conexão TCP; DNS resolve normalmente. Não foi feita tentativa de raspagem de API não documentada como contorno.",
+    "connectivity_check": {"dns_resolved": true, "tcp_connect": "timeout apos 15-20s em ambas as tentativas"},
+    "status": "proposta_futura",
+    "future_proposal": "Implementável sem mudança de código: assim que houver acesso de rede a ix.br (rede diferente, VPN, ou execução fora deste ambiente), o mesmo fluxo já documentado (extrair participantes, consultar RDAP/RIPEstat já existentes, excluir CDN/governo/educação/cloud, exigir CNPJ exato) pode ser executado."
+  },
+
+  "q5_titulares_rdap_identificados": {
+    "answer": 0,
+    "reason": "Sem lista de ASNs do IX.br/RJ (bloqueado, ver q4), não havia insumo para novas consultas RDAP nesta sessão.",
+    "existing_capability": "src/fiscalizanatel/connectors/rdap/client.py já existe, é funcional e sanitiza campos sensíveis (email/tel/endereço). Uma consulta de exemplo pré-existente (AS22548, NIC.br) está cacheada em data/interim/technical_cache/rdap/asn-22548.json."
+  },
+
+  "q6_cnpjs_exatos_resolvidos": {
+    "answer": "Não aplicável ao escopo desta sessão (nenhum ASN novo do IX.br para resolver). No radar administrativo (PNCP/Compras.gov/Postes), 4682 candidatos têm identity_status=confirmed com CNPJ exato — ver q9/q10 abaixo para o funil completo.",
+    "radar_funnel": {
+      "candidatos_brutos": 6329,
+      "cnpjs_unicos": 6290,
+      "identidade_resolvida_confirmed": 4682,
+      "nao_localizado": 1553,
+      "ambiguo": 57,
+      "dados_insuficientes": 37
+    }
+  },
+
+  "q7_cruzados_com_anatel": {
+    "answer": "4682 candidatos administrativos (PNCP/Compras.gov/Postes) têm correspondência SCM por CNPJ completo, já registrada em candidate_entity.regulatory_status. Nenhum ASN do IX.br foi cruzado nesta sessão (ver q4).",
+    "regulatory_status_distribution": {
+      "correspondencia_scm_localizada_por_cnpj_completo": 4675,
+      "autorizacao_nao_localizada_snapshot_consultado": 1129,
+      "autorizacao_nao_localizada_snapshot_regulatorio_diferente": 481,
+      "dados_insuficientes": 35,
+      "correspondencia_confirmada_por_cnpj_no_snapshot": 5,
+      "correspondencia_confirmada_por_cnpj_completo_outro": 2,
+      "sem_valor": 2
+    }
+  },
+
+  "q8_divergencias_municipais_encontradas": {
+    "answer": 0,
+    "reason": "15.217 observações operacionais reais foram obtidas (M-Lab, 30 dias), mas sem identidade ASN↔CNPJ resolvida (ver q1) não é possível compará-las a declarações municipais por prestador — só por município, que já era o recorte da consulta. territorial_status em pole_contract permanece 100% not_determined. Zero divergências foram inferidas ou inventadas."
+  },
+
+  "q9_casos_com_duas_fontes_independentes": {
+    "answer": 2,
+    "reconciled": true,
+    "method": "canonical_candidate_link: canonical_entity_id (1 por CNPJ válido) com mais de um candidate_id vinculado, ou seja, candidatos criados independentemente por conectores diferentes que convergiram deterministicamente para o mesmo CNPJ.",
+    "cases": [
+      {
+        "cnpj": "15644251000186",
+        "name": "GMAES TELECOM LTDA -ME",
+        "sources": ["pncp_pipeline", "anatel_postes_pipeline"]
+      },
+      {
+        "cnpj": "71208516000174",
+        "name": "ALGAR TELECOM S/A",
+        "sources": ["compras_gov_pipeline", "anatel_postes_pipeline"],
+        "detail_doc": "docs/diagnostico_multifonte_algar.md"
+      }
+    ],
+    "note": "Uma primeira tentativa via candidate_link JOIN external_observation deu 0, mas mede outra coisa (observações dentro de um único candidato). A definição do relatório é canonical_candidate_link, confirmada correta. Ambos os casos seguem pending_review."
+  },
+
+  "q10_resultados_inconclusivos": {
+    "radar_administrativo": {"ambiguous": 57, "insufficient": 37, "not_located": 1553, "total_nao_confirmado": 1647},
+    "postes": {"ambiguous": 74, "insufficient": 2343, "not_located": 1259, "total_nao_confirmado": 3676},
+    "revisao_humana_realizada": {
+      "candidate_link_decided_by_pipeline": 8188,
+      "candidate_link_decided_by_human_moderator": 2,
+      "candidate_entity_candidate_status_pending_review": 6329,
+      "nota": "100% dos 6329 candidatos administrativos seguem como pending_review; apenas 2 decisões em todo o radar foram tomadas por humano. Nenhum deve ser chamado de 'confirmado' ou 'suspeito' fora desse contexto técnico."
+    }
+  },
+
+  "q11_bloqueios_que_permanecem": [
+    "M-Lab: RESOLVIDO nesta sessão — grupo Discuss ingressado, consulta real executada (15.217 medições, 100 ASNs). Identidade ASN↔CNPJ segue bloqueada pela licença NIC.br (docs/fontes/analise-termos-nicbr.md), não por acesso.",
+    "IX.br/RJ: página https://ix.br/particip/rj inacessível desta rede (timeout de conexão).",
+    "Estações Licenciadas (Anatel): RESOLVIDO — baixado, cruzado por CNPJ exato; 2 CNPJs com licença ativa localizados na SCM (1 com acesso declarado, 1 sem).",
+    "SIMET: exportação documentada não contém identidade de prestador (limite estrutural da fonte, não bloqueio técnico).",
+    "Revisão humana: amostra cega (110), Postes (100) e estudo pareado (20) seguem vazias, aguardando preenchimento humano real."
+  ],
+
+  "q12_fonte_que_efetivamente_acrescentou_capacidade_de_descoberta": {
+    "answer": "Duas fontes acrescentaram descoberta real nesta sessão. (1) M-Lab: 15.217 medições reais em 100 ASNs distintos (93 acima do limiar de robustez) no recorte Rio de Janeiro/Nova Iguaçu — presença de rede observada, não identidade jurídica (ASN↔CNPJ segue bloqueado por licença NIC.br). (2) Estações Licenciadas (Anatel): 97 estações/69 CNPJs cruzados por CNPJ exato; 2 CNPJs com licença ativa localizados na SCM, sendo 1 com acesso declarado convergente (Telexperts Telecomunicações) e 1 sem acesso declarado no município (JF Soluções Informática) — infraestrutura real cruzada com identidade jurídica real, sem inferência por nome. SIMET e IX.br permanecem em classificação/bloqueio, sem dado novo. A capacidade de descoberta administrativa (PNCP + Compras.gov + Postes) segue com 4682 candidatos com identidade CNPJ confirmada, dos quais apenas 2 decisões foram humanas."
+  }
+}

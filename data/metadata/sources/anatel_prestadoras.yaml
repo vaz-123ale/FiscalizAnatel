@@ -1,0 +1,51 @@
+id: anatel_prestadoras
+mantenedor: Anatel
+url: https://www.anatel.gov.br/dadosabertos/paineis_de_dados/outorga_e_licenciamento/prestadoras_servicos_telecomunicacoes.zip
+coleta_utc: 2026-08-24T03:16:18Z
+arquivo_bruto: data/raw/anatel/prestadoras_servicos_telecomunicacoes.zip
+tamanho_bytes: 14642455
+sha256: 1E3486AE936B1389328E8AE314A1DCCFD541D33E8D30164D2A42D5D419EFF405
+http_status: 200
+ultima_modificacao_utc: 2026-08-23T10:57:47Z
+licenca:
+  status: clara
+  condicao: licença aberta com atribuição da Anatel como fonte
+formato:
+  arquivo_interno: prestadoras_servicos_telecomunicacoes.csv
+  encoding: UTF-8 com BOM
+  separador: semicolon
+  colunas: 24
+  linhas: 274631
+campos_confirmados:
+  - Tipo de Identificação
+  - CNPJ ou CPF
+  - Nome Entidade Prestadora de Serviço
+  - Nome Fantasia
+  - Tipo de Entidade
+  - Tipo de Outorga
+  - Fistel da Outorga
+  - Processo SEI da Outorga
+  - Data Inclusão da Outorga
+  - Serviço da Notificação
+  - Código e Nome do Serviço da Notificação
+  - Fistel da Notificação
+  - Processo SEI da Notificação
+  - Data Inclusão da Notificação
+  - Logradouro do Endereço Sede
+  - Número do Endereço Sede
+  - Complemento do Endereço Sede
+  - Bairro do Endereço Sede
+  - CEP do Endereço Sede
+  - Código IBGE do Município do Endereço Sede
+  - Nome do Município do Endereço Sede
+  - UF do Endereço Sede
+  - Telefone Principal
+  - Endereço Eletrônico
+inspecao:
+  status: aprovada_com_ressalvas
+  caminho: data/interim/inspect/anatel_prestadoras
+  registros_scm: 20776
+ressalvas:
+  - Não existe coluna explícita de situação.
+  - Município da sede não comprova cobertura.
+  - A base contém dados pessoais; aplicar minimização antes do processamento.

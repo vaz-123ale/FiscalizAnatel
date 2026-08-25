@@ -1,0 +1,38 @@
+{
+  "probe_version": "1.0.0",
+  "generated_at": "2026-08-24T23:44:27.355610+00:00",
+  "scope": [
+    "Rio de Janeiro",
+    "Nova Iguaçu"
+  ],
+  "target_days": 30,
+  "fallback_days": 90,
+  "query": "SELECT\n  client.Geo.city AS municipality,\n  client.Network.ASNumber AS asn,\n  COUNT(*) AS measurement_count,\n  COUNT(DISTINCT date) AS distinct_days,\n  MIN(date) AS first_observed,\n  MAX(date) AS last_observed,\n  COUNT(DISTINCT client.Geo.postalCode) AS postal_code_count,\n  APPROX_QUANTILES(a.MeanThroughputMbps, 100)[SAFE_ORDINAL(50)] AS median_download_mbps,\n  APPROX_QUANTILES(a.MinRTT, 100)[SAFE_ORDINAL(50)] AS median_min_rtt_ms,\n  APPROX_QUANTILES(a.LossRate, 100)[SAFE_ORDINAL(50)] AS median_loss_rate\nFROM `measurement-lab.ndt.unified_downloads`\nWHERE date BETWEEN @start_date AND @end_date\n  AND client.Geo.countryCode = 'BR'\n  AND client.Geo.Subdivision1Name = 'Rio de Janeiro'\n  AND client.Geo.city IN ('Rio de Janeiro', 'Nova Iguaçu')\n  AND client.Network.ASNumber IS NOT NULL\nGROUP BY municipality, asn",
+  "privacy": {
+    "aggregation": "ASN, município e período",
+    "forbidden_persistence": [
+      "client_ip",
+      "ip",
+      "latitude",
+      "longitude",
+      "user_id",
+      "uuid"
+    ],
+    "individual_measurements_persisted": false
+  },
+  "threshold": {
+    "measurements": 5,
+    "distinct_days": 3
+  },
+  "measured": {
+    "aggregated_rows": 100,
+    "unique_asns": 100,
+    "asns_above_threshold": 93
+  },
+  "inferred": {},
+  "status": "PARTIAL",
+  "access": "aggregated_official_export",
+  "source_file": "C:\\Users\\PGDSE7~1\\AppData\\Local\\Temp\\claude\\c--Users-PGD-SE7-Downloads-FiscalizAnatel-Parte-0\\e1f08d69-9fcb-4e86-b5ca-6b3292c08c2c\\scratchpad\\mlab_result_30d.csv",
+  "source_sha256": "e7d45f985a6ca0e95ebb08dd5d74b2962daf78af7710d3d8ae73eef1a4ebc305",
+  "limitation": "A identidade ASN↔CNPJ e a comparação Anatel ainda exigem enriquecimento determinístico."
+}

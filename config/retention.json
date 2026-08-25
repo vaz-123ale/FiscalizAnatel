@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "accepted_observation_days": 365,
+  "full_ip_persistence_days": 0,
+  "moderation_events": "append-only",
+  "free_text_in_technical_logs": false,
+  "automatic_deletion_enabled": false
+}

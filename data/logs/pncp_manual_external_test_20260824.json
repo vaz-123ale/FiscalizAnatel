@@ -1,0 +1,29 @@
+{
+  "tested_at_local_date": "2026-08-24",
+  "execution_environment": "Windows PowerShell no computador do usuário",
+  "endpoint": "https://pncp.gov.br/api/consulta/v1/contratos",
+  "parameters": {
+    "dataInicial": "20260823",
+    "dataFinal": "20260824",
+    "pagina": 1
+  },
+  "curl": {
+    "dns_resolved": true,
+    "ipv4": "189.9.176.245",
+    "tcp_443_connected": true,
+    "http_version": "HTTP/1.x",
+    "request_sent": true,
+    "tls_renegotiated": true,
+    "exit_code": 56,
+    "failure": "schannel: server closed abruptly (missing close_notify)",
+    "response_body_received": false
+  },
+  "invoke_web_request": {
+    "failure": "WebException: tempo limite da operação atingido",
+    "response_body_received": false,
+    "output_file_created": false
+  },
+  "conclusion": "A indisponibilidade também ocorre fora do Python. Nenhum payload oficial foi obtido e nenhuma importação deve ser executada.",
+  "raw_snapshot_preserved": true,
+  "official_records_added": 0
+}

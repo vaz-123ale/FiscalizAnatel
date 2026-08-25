@@ -1,0 +1,31 @@
+id: ibge_malha_2025
+mantenedor: IBGE
+url: https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/UFs/RJ/RJ_Municipios_2025.zip
+coleta_utc: 2026-08-24T03:18:24Z
+arquivo_bruto: data/raw/ibge/RJ_Municipios_2025.zip
+arquivo_metodologia: data/raw/ibge/nota_metodologica_malha_municipal_2025.pdf
+tamanho_bytes: 4959687
+sha256: 41F7F31A2F5F23B5B58B75A047C3D9C8239A7013523E12DDD0BA8052AA7094C6
+metodologia_sha256: BC88C44624C8852B4796B72B525F9092CD770415403C1A3486A8D48BCEFC9E89
+http_status: 200
+versao: Malha Municipal Digital 2025; Nota Metodológica 01/2026
+licenca:
+  status: clara
+  identificador: CC BY 4.0
+  condicao: atribuição dos créditos ao IBGE
+formato:
+  tipo: Esri Shapefile
+  encoding: UTF-8
+  registros: 92
+  chave_municipal: CD_MUN
+  geometria: Polygon ou MultiPolygon
+  crs: SIRGAS 2000
+  epsg: 4674
+  escala_definida: false
+inspecao:
+  status: aprovada_com_ressalvas
+  caminho: data/interim/inspect/ibge_malha_2025
+ressalvas:
+  - Limites são aproximados e não constituem demarcação oficial.
+  - A malha não comprova cobertura, operação ou localização de infraestrutura.
+  - Toda generalização ou transformação deve ser informada ao usuário final.

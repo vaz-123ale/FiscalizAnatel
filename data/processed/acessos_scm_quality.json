@@ -1,0 +1,20 @@
+{
+  "source_zip": "C:/Users/PGD SE7/Downloads/FiscalizAnatel_Parte_0/FiscalizAnatel/data/raw/anatel/acessos_banda_larga_fixa.zip",
+  "source_sha256": "8957b653aa444b65625d4d1e3272fb101d946c5bb5cc1ef8f2996bd3671e9f0b",
+  "members_used": [
+    "Acessos_Banda_Larga_Fixa_2025.csv",
+    "Acessos_Banda_Larga_Fixa_2026.csv"
+  ],
+  "input_rows_scanned": 12310143,
+  "selected_raw_rows": 97606,
+  "output_rows": 11615,
+  "latest_rows": 596,
+  "first_month": "2025-01",
+  "latest_month": "2026-06",
+  "raw_selected_accesses": 35185460,
+  "processed_accesses": 35185460,
+  "latest_accesses": 1953194,
+  "municipality_filter": "Código IBGE Município",
+  "name_uf_fallback_used": false,
+  "negative_accesses": 0
+}

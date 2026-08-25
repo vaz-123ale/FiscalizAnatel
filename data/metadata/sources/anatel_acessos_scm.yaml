@@ -1,0 +1,32 @@
+id: anatel_acessos_scm
+mantenedor: Anatel
+url: https://www.anatel.gov.br/dadosabertos/paineis_de_dados/acessos/acessos_banda_larga_fixa.zip
+coleta_utc: 2026-08-24T03:31:02Z
+arquivo_bruto: data/raw/anatel/acessos_banda_larga_fixa.zip
+tamanho_bytes: 1029180610
+sha256: 8957B653AA444B65625D4D1E3272FB101D946C5BB5CC1EF8F2996BD3671E9F0B
+http_status: 200
+ultima_modificacao_utc: 2026-08-01T10:32:27Z
+licenca:
+  status: clara
+  condicao: licença aberta com atribuição da Anatel como fonte
+formato:
+  membros_zip: 27
+  cobertura: 2007-03 a 2026-06
+  encoding: UTF-8 com BOM
+  separador: semicolon
+  decimal_velocidade: comma
+  data: campos separados Ano e Mês
+  colunas_2007_2020: 13
+  colunas_2021_em_diante: 16
+inspecao:
+  status: aprovada_com_ressalvas
+  metodo: inventário integral do ZIP e leitura em fluxo do CSV anual de 2026
+  caminho: data/interim/inspect/anatel_acessos
+  resultado: data/metadata/anatel_acessos_2026_inspection.json
+  linhas_2026: 4154103
+  cnpjs_2026: 11744
+ressalvas:
+  - O esquema muda a partir de 2021.
+  - A soma de acessos em vários meses não representa estoque numa única data.
+  - Dados declarados pelas prestadoras não provam isoladamente regularidade ou cobertura.

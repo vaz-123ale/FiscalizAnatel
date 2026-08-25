@@ -1,0 +1,159 @@
+{
+  "manifest_version": "1.0.0",
+  "frozen_at_utc": "2026-08-24T21:42:08.544969+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": [
+    "altair==6.2.2",
+    "annotated-types==0.8.0",
+    "anyio==4.14.2",
+    "attrs==26.1.0",
+    "blinker==1.9.0",
+    "certifi==2026.7.22",
+    "charset-normalizer==3.5.1",
+    "click==8.4.2",
+    "colorama==0.4.6",
+    "coverage==7.15.4",
+    "duckdb==1.5.5",
+    "et_xmlfile==2.0.0",
+    "# Editable Git install with no remote (fiscalizanatel==0.1.0)",
+    "-e c:\\users\\pgd se7\\downloads\\fiscalizanatel_parte_0\\fiscalizanatel",
+    "geopandas==1.1.4",
+    "greenlet==3.5.5",
+    "h11==0.16.0",
+    "httptools==0.8.0",
+    "idna==3.19",
+    "iniconfig==2.3.0",
+    "itsdangerous==2.2.0",
+    "Jinja2==3.1.6",
+    "jsonschema==4.26.0",
+    "jsonschema-specifications==2025.9.1",
+    "lxml==6.1.2",
+    "MarkupSafe==3.0.3",
+    "narwhals==2.25.0",
+    "networkx==3.6.1",
+    "numpy==2.5.2",
+    "openpyxl==3.1.5",
+    "packaging==26.3",
+    "pandas==2.3.3",
+    "pdf2image==1.17.0",
+    "pillow==12.3.0",
+    "playwright==1.62.0",
+    "pluggy==1.6.0",
+    "protobuf==7.36.0",
+    "pyarrow==23.0.1",
+    "pydantic==2.13.4",
+    "pydantic-settings==2.15.0",
+    "pydantic_core==2.46.4",
+    "pydeck==0.9.3",
+    "pyee==13.0.1",
+    "Pygments==2.21.0",
+    "pyogrio==0.13.0",
+    "pyproj==3.7.2",
+    "pytest==9.1.1",
+    "pytest-cov==7.1.0",
+    "python-dateutil==2.9.0.post0",
+    "python-docx==1.2.0",
+    "python-dotenv==1.2.3",
+    "python-multipart==0.0.32",
+    "pytz==2026.3.post1",
+    "RapidFuzz==3.14.5",
+    "referencing==0.37.0",
+    "requests==2.34.2",
+    "rpds-py==2026.6.3",
+    "ruff==0.16.4",
+    "shapely==2.1.2",
+    "six==1.17.0",
+    "starlette==1.6.0",
+    "streamlit==1.62.0",
+    "tenacity==9.1.4",
+    "toml==0.10.2",
+    "typing-inspection==0.4.4",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.3",
+    "Unidecode==1.4.0",
+    "urllib3==2.7.0",
+    "uvicorn==0.52.4",
+    "watchdog==6.0.0",
+    "websockets==16.1.1"
+  ],
+  "artifacts": [
+    {
+      "path": "data/fiscalizanatel.duckdb",
+      "exists": true,
+      "size": 58208256,
+      "sha256": "110f10c0bbb96179154289e35368984a3f4cfd11bbd185bae0d0170c06e6fc6b"
+    },
+    {
+      "path": "config/page_registry.json",
+      "exists": true,
+      "size": 2416,
+      "sha256": "9e9514bbce420b72d09957ffe62576dffe7326d0cf47a84bf2d18a63f064594e"
+    },
+    {
+      "path": "config/priority_rules.json",
+      "exists": true,
+      "size": 457,
+      "sha256": "beaa2dbf3c9560e181bb7f4d24f563c248c5cc0f0f9b53a151b28becea38b42b"
+    },
+    {
+      "path": "config/source_frequencies.json",
+      "exists": true,
+      "size": 722,
+      "sha256": "39af1983ca251d54bc9949c63e0be1b7e90fd2683cb668833c222e2d269e5728"
+    },
+    {
+      "path": "data/metadata/performance_report.json",
+      "exists": true,
+      "size": 2889,
+      "sha256": "6b327c4cc1eecfcee557db1f2f0810de8167567667ce719db4951045e44f0be5"
+    },
+    {
+      "path": "data/metadata/site_diagnostic.json",
+      "exists": true,
+      "size": 9047,
+      "sha256": "3febcba5cd9dfdfe2b0fda2c4325122cb8480314b06b89e67be50913205a23b3"
+    },
+    {
+      "path": "outputs/visual_qa/report.json",
+      "exists": true,
+      "size": 114746,
+      "sha256": "a7a08f9ab6b8612cf11f8117ac0c27357a115b06a1ac9d92baa1048ced8c5c6a"
+    },
+    {
+      "path": "data/validation/experiment_manifest.json",
+      "exists": true,
+      "size": 2100,
+      "sha256": "95a6937632fdd3dbc5f24f1e8e34fe59b48e21cf591492ce158cc1925a999a16"
+    },
+    {
+      "path": "data/validation/validation_metrics.json",
+      "exists": true,
+      "size": 472,
+      "sha256": "48ddcbdb2b3b911a7a6c1af815dc554cad15ae46de6037b6b06cb42fc9e5ca02"
+    },
+    {
+      "path": "data/metadata/operational_presence_probe.json",
+      "exists": true,
+      "size": 1957,
+      "sha256": "ec1a853db443911ae91c218cde52682ac1a5436a486311a429cf359ad9fc4b2c"
+    },
+    {
+      "path": "docs/FiscalizAnatel_relatorio_final.docx",
+      "exists": true,
+      "size": 43850,
+      "sha256": "7100e079c0ae1a59177e07312b2f5b44c066f8b314fb1a8adbcdc4a9553a2388"
+    }
+  ],
+  "environments": [
+    "real",
+    "demo"
+  ],
+  "selection_contract": "typed-v1",
+  "review_model": "append-only events",
+  "limitations": [
+    "Snapshots locais; não é monitoramento em tempo real.",
+    "NIC.br/ASN não integra o MVP real por acesso/licença não encerrados.",
+    "Triagem não constitui decisão sancionatória."
+  ]
+}

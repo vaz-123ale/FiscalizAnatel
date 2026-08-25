@@ -1,0 +1,7 @@
+municipios:
+  - nome: Rio de Janeiro
+    uf: RJ
+    codigo_ibge: 3304557
+  - nome: Nova Iguaçu
+    uf: RJ
+    codigo_ibge: 3303500

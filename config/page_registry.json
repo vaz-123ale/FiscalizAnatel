@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "groups": [
+    {"name": "Operação", "menu": true, "pages": [
+      {"path": "app_pages/home.py", "route": "/", "title": "Central", "icon": ":material/dashboard:"},
+      {"path": "app_pages/changes.py", "route": "/changes", "title": "Mudanças e alertas", "icon": ":material/change_circle:"},
+      {"path": "app_pages/queue.py", "route": "/queue", "title": "Fila de triagem", "icon": ":material/format_list_numbered:"}
+    ]},
+    {"name": "Investigação", "menu": true, "pages": [
+      {"path": "app_pages/radar.py", "route": "/radar", "title": "Radar externo", "icon": ":material/radar:"},
+      {"path": "app_pages/dossier.py", "route": "/dossier", "title": "Dossiê do caso", "icon": ":material/folder_open:"},
+      {"path": "app_pages/graph.py", "route": "/graph", "title": "Grafo de vínculos", "icon": ":material/account_tree:"},
+      {"path": "app_pages/copilot.py", "route": "/copilot", "title": "Copiloto", "icon": ":material/assistant:"},
+      {"path": "app_pages/search.py", "route": "/search", "title": "Busca", "icon": ":material/search:"}
+    ]},
+    {"name": "Colaboração", "menu": true, "pages": [
+      {"path": "app_pages/citizen_observation.py", "route": "/citizen_observation", "title": "Registrar observação", "icon": ":material/add_comment:"}
+    ]},
+    {"name": "Governança", "menu": true, "pages": [
+      {"path": "app_pages/citizen_moderation.py", "route": "/citizen_moderation", "title": "Moderação", "icon": ":material/fact_check:"},
+      {"path": "app_pages/regularization.py", "route": "/regularization", "title": "Regularização", "icon": ":material/task_alt:"},
+      {"path": "app_pages/impact.py", "route": "/impact", "title": "Impacto", "icon": ":material/monitoring:"},
+      {"path": "app_pages/validation.py", "route": "/validation", "title": "Validação", "icon": ":material/science:"},
+      {"path": "app_pages/classification.py", "route": "/classification", "title": "Metodologia", "icon": ":material/rule:"},
+      {"path": "app_pages/sources.py", "route": "/sources", "title": "Fontes e auditoria", "icon": ":material/database:"}
+    ]},
+    {"name": "Contextual", "menu": false, "pages": [
+      {"path": "app_pages/profile.py", "route": "/profile", "title": "Perfil da prestadora", "icon": ":material/apartment:"},
+      {"path": "app_pages/map.py", "route": "/map", "title": "Mapa", "icon": ":material/map:"}
+    ]}
+  ]
+}

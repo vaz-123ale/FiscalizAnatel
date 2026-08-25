@@ -1,0 +1,22 @@
+{
+  "run_id": "pncp-run:cb87f6d4-edee-4986-87d8-df3d7d8d2637",
+  "action": "run",
+  "status": "success",
+  "stats": {
+    "received": 3,
+    "accepted": 2,
+    "rejected": 1,
+    "ambiguous": 1,
+    "inserted": {
+      "external_observation": 0,
+      "candidate_entity": 0,
+      "candidate_link": 0,
+      "evidence_item": 0,
+      "source_snapshot": 0
+    },
+    "new_candidates": 0,
+    "duplicates": 2,
+    "run_id": "pncp-run:cb87f6d4-edee-4986-87d8-df3d7d8d2637",
+    "sha256": "84952d8b87b037f8d6dd23b86b0347f49cb40f6e1896a971cd252dacd6b020a8"
+  }
+}

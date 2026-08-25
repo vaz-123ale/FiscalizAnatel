@@ -1,0 +1,8 @@
+{
+  "data": [
+    {"numeroControlePNCP":"00000000000000-2-000001/2026","numeroContratoEmpenho":"FIX-001","objetoContrato":"Prestação continuada de link dedicado de acesso à internet","dataAssinatura":"2026-08-01","dataPublicacaoPncp":"2026-08-02T10:00:00","valorGlobal":12000,"niFornecedor":"11222333000181","nomeRazaoSocialFornecedor":"FICTÍCIA CONECTIVIDADE LTDA","orgaoEntidade":{"razaoSocial":"ÓRGÃO SINTÉTICO"},"unidadeOrgao":{"codigoIbge":"3304557","municipioNome":"Rio de Janeiro"}},
+    {"numeroControlePNCP":"00000000000000-2-000002/2026","numeroContratoEmpenho":"FIX-002","objetoContrato":"Aquisição isolada de roteadores e cabos sem prestação de serviço","dataAssinatura":"2026-08-03","dataPublicacaoPncp":"2026-08-04T10:00:00","valorGlobal":5000,"niFornecedor":"AA2223330001B1","nomeRazaoSocialFornecedor":"FICTÍCIA EQUIPAMENTOS LTDA","orgaoEntidade":{"razaoSocial":"ÓRGÃO SINTÉTICO"},"unidadeOrgao":{"codigoIbge":"3303500","municipioNome":"Nova Iguaçu"}},
+    {"numeroControlePNCP":"00000000000000-2-000003/2026","numeroContratoEmpenho":"FIX-003","objetoContrato":"Serviços gerais de tecnologia e conectividade","dataAssinatura":"2026-08-05","dataPublicacaoPncp":"2026-08-06T10:00:00","valorGlobal":8000,"niFornecedor":null,"nomeRazaoSocialFornecedor":"FORNECEDOR AMBÍGUO FICTÍCIO","orgaoEntidade":{"razaoSocial":"ÓRGÃO SINTÉTICO"},"unidadeOrgao":{"codigoIbge":"3304557","municipioNome":"Rio de Janeiro"}}
+  ],
+  "totalRegistros":3,"totalPaginas":1,"numeroPagina":1,"paginasRestantes":0,"empty":false
+}

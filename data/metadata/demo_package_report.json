@@ -1,0 +1,35 @@
+{
+  "prepared_at": "2026-08-24T20:44:25.712988+00:00",
+  "offline_capable": true,
+  "integrity": {
+    "run_id": "verify-run:246fe6a7-d355-4410-8aab-dff016cb043d",
+    "checked_at": "2026-08-24T20:44:25.712988+00:00",
+    "database_exists": true,
+    "processed_parquets": 14,
+    "raw_files": 13,
+    "tables": 19,
+    "orphan_evidence": 0,
+    "unknown_sources": 0,
+    "mixed_real_synthetic": 0,
+    "errors": [],
+    "status": "ok"
+  },
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\PGD SE7\\Downloads\\FiscalizAnatel_Parte_0\\FiscalizAnatel\\.venv\\Scripts\\python.exe",
+        "smoke_test.py"
+      ],
+      "returncode": 0,
+      "output": "SMOKE TEST OK\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\PGD SE7\\Downloads\\FiscalizAnatel_Parte_0\\FiscalizAnatel\\.venv\\Scripts\\python.exe",
+        "scripts/validate_demo.py"
+      ],
+      "returncode": 0,
+      "output": "{\n  \"generated_at\": \"2026-08-24T20:44:25.687247+00:00\",\n  \"pipeline\": {\n    \"run_id\": \"verify-run:fb94e1e9-34ce-4570-8ca6-04ca0ad1e52b\",\n    \"checked_at\": \"2026-08-24T20:44:25.566853+00:00\",\n    \"database_exists\": true,\n    \"processed_parquets\": 14,\n    \"raw_files\": 13,\n    \"tables\": 19,\n    \"orphan_evidence\": 0,\n    \"unknown_sources\": 0,\n    \"mixed_real_synthetic\": 0,\n    \"errors\": [],\n    \"status\": \"ok\"\n  },\n  \"findings\": [\n    {\n      \"check\": \"candidate_origin\",\n      \"violations\": 0\n    },\n    {\n      \"check\": \"missing_hash\",\n      \"violations\": 0\n    },\n    {\n      \"check\": \"impossible_date\",\n      \"violations\": 0\n    },\n    {\n      \"check\": \"citizen_territory_leak\",\n      \"violations\": 0\n    },\n    {\n      \"check\": \"forbidden_patterns:citizen_observations.sqlite3\",\n      \"violations\": 0\n    }\n  ],\n  \"status\": \"ok\"\n}\n"
+    }
+  ]
+}

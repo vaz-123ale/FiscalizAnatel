@@ -1,0 +1,9 @@
+ordem,id,nome,mantenedor,formato,papel_mvp,status_inspecao,arquivo_bruto_inspecionado,url_oficial
+1,anatel_prestadoras,Prestadoras de telecomunicações,Anatel,ZIP/CSV,essencial,validado,sim,https://www.anatel.gov.br/dadosabertos/paineis_de_dados/outorga_e_licenciamento/prestadoras_servicos_telecomunicacoes.zip
+2,anatel_acessos_scm,Acessos de banda larga fixa,Anatel,ZIP/CSV,essencial,validado,sim,https://www.anatel.gov.br/dadosabertos/paineis_de_dados/acessos/acessos_banda_larga_fixa.zip
+3,nicbr_asn_blocos,ASN e blocos,NIC.br/Registro.br,TXT delimitado,extensao_futura,bloqueado_licenca,sim,https://ftp.registro.br/pub/numeracao/origin/nicbr-asn-blk-latest.txt
+4,ibge_localidades,Localidades do RJ,IBGE,API JSON,essencial,validado,sim,https://servicodados.ibge.gov.br/api/v1/localidades/estados/RJ/municipios
+5,ibge_malha_2025,Malha municipal 2025 do RJ,IBGE,ZIP/SHP,mvp_mapa,validado,sim,https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/UFs/RJ/RJ_Municipios_2025.zip
+6,rfb_cnpj,CNPJ público,Receita Federal,múltiplos arquivos,adiado,catalogado,nao,https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/cadastros
+7,bgp_routeviews_ris,BGP atual e histórico,RouteViews/RIPE RIS,API/MRT,complementar,catalogado,nao,https://api.routeviews.org/docs/
+8,mlab_ndt,M-Lab NDT,Measurement Lab,BigQuery/GCS,complementar,catalogado,nao,https://www.measurementlab.net/tests/ndt/

@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-08-24T16:30:30.741018+00:00",
+  "run_id": "pncp-run:56edbda5-6baa-4736-8377-f1398891a4bb",
+  "connector": "pncp",
+  "dns": true,
+  "tcp_https": true,
+  "tls": true,
+  "proxy_configured": false,
+  "request": {
+    "base_url": "https://pncp.gov.br",
+    "path": "/api/consulta/v1/contratos",
+    "method": "GET",
+    "parameters": {
+      "dataInicial": "20260823",
+      "dataFinal": "20260824",
+      "pagina": 1
+    },
+    "prepared_url": "https://pncp.gov.br/api/consulta/v1/contratos?dataInicial=20260823&dataFinal=20260824&pagina=1",
+    "header_names": [
+      "Accept",
+      "User-Agent"
+    ],
+    "http_version": "negotiated by urllib3; normally HTTP/1.1",
+    "allow_redirects": true,
+    "timeout_seconds": [
+      8,
+      25
+    ],
+    "attempts": 1,
+    "minimum_interval_seconds": 0.5,
+    "strategy": {
+      "connection": "session",
+      "accept": "application/json",
+      "accept_encoding": "default",
+      "user_agent": "FiscalizAnatel/0.1 (+https://github.com/fiscalizanatel; coleta-auditavel)"
+    }
+  },
+  "documentation": {
+    "failure": "ReadTimeout",
+    "cause": "HTTPSConnectionPool(host='pncp.gov.br', port=443): Read timed out. (read timeout=20)"
+  },
+  "openapi": {
+    "failure": "ReadTimeout",
+    "cause": "HTTPSConnectionPool(host='pncp.gov.br', port=443): Read timed out. (read timeout=20)"
+  },
+  "query": {
+    "base_url": "https://pncp.gov.br",
+    "path": "/api/consulta/v1/contratos",
+    "method": "GET",
+    "parameters": {
+      "dataInicial": "20260823",
+      "dataFinal": "20260824",
+      "pagina": 1
+    },
+    "prepared_url": "https://pncp.gov.br/api/consulta/v1/contratos?dataInicial=20260823&dataFinal=20260824&pagina=1",
+    "header_names": [
+      "Accept",
+      "User-Agent"
+    ],
+    "http_version": "negotiated by urllib3; normally HTTP/1.1",
+    "allow_redirects": true,
+    "timeout_seconds": [
+      8,
+      25
+    ],
+    "attempts": 1,
+    "minimum_interval_seconds": 0.5,
+    "strategy": {
+      "connection": "session",
+      "accept": "application/json",
+      "accept_encoding": "default",
+      "user_agent": "FiscalizAnatel/0.1 (+https://github.com/fiscalizanatel; coleta-auditavel)"
+    },
+    "failure": "PncpHttpError",
+    "cause": "PNCP retornou HTTP 503."
+  },
+  "failure_category": "ReadTimeout,ReadTimeout,PncpHttpError",
+  "external_commands": {
+    "curl": "curl.exe -v --connect-timeout 15 --max-time 60 `\n  -H \"Accept: application/json\" `\n  -H \"User-Agent: FiscalizAnatel/0.1 contato-projeto-academico\" `\n  \"https://pncp.gov.br/api/consulta/v1/contratos?dataInicial=20260823&dataFinal=20260824&pagina=1\"",
+    "invoke_web_request": "Invoke-WebRequest `\n  -Uri \"https://pncp.gov.br/api/consulta/v1/contratos?dataInicial=20260823&dataFinal=20260824&pagina=1\" `\n  -Headers @{ Accept = \"application/json\"; \"User-Agent\" = \"FiscalizAnatel/0.1 contato-projeto-academico\" } `\n  -TimeoutSec 60 `\n  -OutFile \"data\\inbox\\pncp\\pncp_manual.json\""
+  }
+}

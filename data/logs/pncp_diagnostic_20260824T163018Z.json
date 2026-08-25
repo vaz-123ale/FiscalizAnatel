@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-08-24T16:30:18.776878+00:00",
+  "run_id": "pncp-run:d03c2ac0-b0d6-4b6f-81bc-76d69d885fbb",
+  "connector": "pncp",
+  "dns": true,
+  "tcp_https": false,
+  "tls": false,
+  "proxy_configured": false,
+  "request": {
+    "base_url": "https://pncp.gov.br",
+    "path": "/api/consulta/v1/contratos",
+    "method": "GET",
+    "parameters": {
+      "dataInicial": "20260823",
+      "dataFinal": "20260824",
+      "pagina": 1
+    },
+    "prepared_url": "https://pncp.gov.br/api/consulta/v1/contratos?dataInicial=20260823&dataFinal=20260824&pagina=1",
+    "header_names": [
+      "Accept",
+      "User-Agent"
+    ],
+    "http_version": "negotiated by urllib3; normally HTTP/1.1",
+    "allow_redirects": true,
+    "timeout_seconds": [
+      8,
+      25
+    ],
+    "attempts": 1,
+    "minimum_interval_seconds": 0.5,
+    "strategy": {
+      "connection": "session",
+      "accept": "application/json",
+      "accept_encoding": "default",
+      "user_agent": "FiscalizAnatel/0.1 (+https://github.com/fiscalizanatel; coleta-auditavel)"
+    }
+  },
+  "documentation": {},
+  "openapi": {},
+  "query": {},
+  "failure_category": "PermissionError",
+  "cause": "[WinError 10013] Foi feita uma tentativa de acesso a um soquete de uma maneira que é proibida pelas permissões de acesso",
+  "external_commands": {
+    "curl": "curl.exe -v --connect-timeout 15 --max-time 60 `\n  -H \"Accept: application/json\" `\n  -H \"User-Agent: FiscalizAnatel/0.1 contato-projeto-academico\" `\n  \"https://pncp.gov.br/api/consulta/v1/contratos?dataInicial=20260823&dataFinal=20260824&pagina=1\"",
+    "invoke_web_request": "Invoke-WebRequest `\n  -Uri \"https://pncp.gov.br/api/consulta/v1/contratos?dataInicial=20260823&dataFinal=20260824&pagina=1\" `\n  -Headers @{ Accept = \"application/json\"; \"User-Agent\" = \"FiscalizAnatel/0.1 contato-projeto-academico\" } `\n  -TimeoutSec 60 `\n  -OutFile \"data\\inbox\\pncp\\pncp_manual.json\""
+  }
+}

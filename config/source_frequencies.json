@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "sources": {
+    "compras-gov": {"frequency_hours": 24, "mode": "incremental"},
+    "anatel-postes": {"frequency_hours": 168, "mode": "incremental"},
+    "pncp": {"frequency_hours": 24, "mode": "circuit_breaker", "failure_threshold": 3, "open_hours": 24},
+    "anatel-acessos": {"frequency_hours": 720, "mode": "snapshot"},
+    "anatel-scm": {"frequency_hours": 168, "mode": "snapshot"},
+    "ibge": {"frequency_hours": 2160, "mode": "snapshot"},
+    "rdap": {"frequency_hours": 24, "mode": "on_demand"},
+    "ripestat": {"frequency_hours": 6, "mode": "on_demand"},
+    "retention": {"frequency_hours": 24, "mode": "report_only"},
+    "integrity": {"frequency_hours": 24, "mode": "verify"}
+  }
+}

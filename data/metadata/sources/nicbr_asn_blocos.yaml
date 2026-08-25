@@ -1,0 +1,38 @@
+id: nicbr_asn_blocos
+mantenedor: NIC.br/Registro.br
+url: https://ftp.registro.br/pub/numeracao/origin/nicbr-asn-blk-latest.txt
+coleta_utc: 2026-08-24T03:16:19Z
+arquivo_bruto: data/raw/nicbr/nicbr-asn-blk-latest.txt
+arquivo_readme: data/raw/nicbr/00README
+arquivo_checksum: data/raw/nicbr/nicbr-asn-blk-latest.txt.sha256
+tamanho_bytes: 861949
+sha256: A5CDE9BA8E717A8BBB8B0F17874FE744BCBA0CF78527ED2D015010E795EC46EA
+checksum_oficial_confere: true
+http_status: 200
+ultima_modificacao_utc: 2026-08-22T03:06:51Z
+licenca:
+  status: nao_esclarecida
+  bloqueio: confirmar autorização para armazenar, transformar, cruzar e redistribuir derivados
+  termos_site: uso informativo não comercial com atribuição; aplicabilidade ao FTP e aos derivados não confirmada
+  contato_oficial: numeracao@registro.br
+  consulta_preparada: docs/fontes/consulta-licenca-nicbr.md
+formato:
+  encoding: UTF-8
+  separador: pipe
+  cabecalho: false
+  campos_fixos:
+    - ASN
+    - OrgName
+    - OrgID_CNPJ
+  campos_variaveis: prefixos IPv4 e IPv6
+inspecao:
+  status: bloqueada_para_uso_derivado
+  linhas_asn: 9112
+  cnpjs_distintos: 8841
+  cnpjs_com_multiplos_asns: 128
+  asns_sem_prefixo: 88
+  prefixos_ipv4: 12992
+  prefixos_ipv6: 8930
+ressalvas:
+  - ASN indica titularidade cadastral de numeração, não cobertura municipal.
+  - O conector não deve ser programado antes da resolução do bloqueio de licença.

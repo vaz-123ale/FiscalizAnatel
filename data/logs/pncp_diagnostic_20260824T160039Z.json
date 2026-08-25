@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-08-24T16:00:39.230577+00:00",
+  "connector": "pncp",
+  "dns": true,
+  "tcp_https": true,
+  "tls": true,
+  "proxy_configured": false,
+  "documentation": {
+    "failure": "ReadTimeout",
+    "cause": "HTTPSConnectionPool(host='pncp.gov.br', port=443): Read timed out. (read timeout=20)"
+  },
+  "openapi": {
+    "failure": "ReadTimeout",
+    "cause": "HTTPSConnectionPool(host='pncp.gov.br', port=443): Read timed out. (read timeout=20)"
+  },
+  "query": {
+    "endpoint": "https://pncp.gov.br/api/consulta/v1/contratos",
+    "failure": "PncpConnectionError",
+    "cause": "Falha de conexão com o PNCP."
+  },
+  "failure_category": "ReadTimeout,ReadTimeout,PncpConnectionError"
+}

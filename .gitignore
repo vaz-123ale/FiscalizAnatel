@@ -1,0 +1,30 @@
+.venv/
+**/__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.streamlit/secrets.toml
+*.py[cod]
+*.duckdb
+*.sqlite3
+
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+*credentials*.json
+*.pem
+*.key
+
+# Dados brutos e intermediários não são versionados.
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+
+# Artefatos gerados não são versionados.
+outputs/*
+!outputs/dossiers/
+outputs/dossiers/*
+!outputs/dossiers/.gitkeep

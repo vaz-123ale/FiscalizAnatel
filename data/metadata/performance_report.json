@@ -1,0 +1,129 @@
+{
+  "measured_at": "2026-08-24T21:41:27.896950+00:00",
+  "environment": "Chromium Playwright na máquina local; não constitui SLA",
+  "visual_measurements": [
+    {
+      "operation": "Busca",
+      "median_ms": 2553.52,
+      "min_ms": 2521.08,
+      "max_ms": 2590.43,
+      "repetitions": 4
+    },
+    {
+      "operation": "Central",
+      "median_ms": 1290.72,
+      "min_ms": 0.0,
+      "max_ms": 3782.74,
+      "repetitions": 4
+    },
+    {
+      "operation": "Copiloto",
+      "median_ms": 2547.69,
+      "min_ms": 2519.25,
+      "max_ms": 2591.22,
+      "repetitions": 4
+    },
+    {
+      "operation": "Dossiê do caso",
+      "median_ms": 2636.57,
+      "min_ms": 2522.28,
+      "max_ms": 2872.82,
+      "repetitions": 4
+    },
+    {
+      "operation": "Fila de triagem",
+      "median_ms": 2559.19,
+      "min_ms": 2536.21,
+      "max_ms": 2605.04,
+      "repetitions": 4
+    },
+    {
+      "operation": "Fontes e auditoria",
+      "median_ms": 2565.65,
+      "min_ms": 2533.84,
+      "max_ms": 2596.88,
+      "repetitions": 4
+    },
+    {
+      "operation": "Grafo de vínculos",
+      "median_ms": 2555.67,
+      "min_ms": 2523.73,
+      "max_ms": 2595.97,
+      "repetitions": 4
+    },
+    {
+      "operation": "Impacto",
+      "median_ms": 2566.13,
+      "min_ms": 2520.01,
+      "max_ms": 2597.9,
+      "repetitions": 4
+    },
+    {
+      "operation": "Mapa",
+      "median_ms": 2554.17,
+      "min_ms": 2527.73,
+      "max_ms": 2580.02,
+      "repetitions": 4
+    },
+    {
+      "operation": "Metodologia",
+      "median_ms": 2558.66,
+      "min_ms": 2515.2,
+      "max_ms": 2609.7,
+      "repetitions": 4
+    },
+    {
+      "operation": "Moderação",
+      "median_ms": 2552.83,
+      "min_ms": 2520.72,
+      "max_ms": 2572.2,
+      "repetitions": 4
+    },
+    {
+      "operation": "Mudanças e alertas",
+      "median_ms": 2568.47,
+      "min_ms": 2541.41,
+      "max_ms": 2599.12,
+      "repetitions": 4
+    },
+    {
+      "operation": "Perfil da prestadora",
+      "median_ms": 2567.14,
+      "min_ms": 2537.87,
+      "max_ms": 2601.7,
+      "repetitions": 4
+    },
+    {
+      "operation": "Radar externo",
+      "median_ms": 2567.35,
+      "min_ms": 2527.14,
+      "max_ms": 2615.5,
+      "repetitions": 4
+    },
+    {
+      "operation": "Registrar observação",
+      "median_ms": 2545.24,
+      "min_ms": 2521.21,
+      "max_ms": 2575.94,
+      "repetitions": 4
+    },
+    {
+      "operation": "Regularização",
+      "median_ms": 2551.44,
+      "min_ms": 2527.09,
+      "max_ms": 2631.27,
+      "repetitions": 4
+    },
+    {
+      "operation": "Validação",
+      "median_ms": 2562.62,
+      "min_ms": 2524.26,
+      "max_ms": 2597.82,
+      "repetitions": 4
+    }
+  ],
+  "environment_switch_ms": [
+    2576.71,
+    2540.72
+  ]
+}

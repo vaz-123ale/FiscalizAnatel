@@ -1,0 +1,52 @@
+[0824/170524.550:WARNING:ui\gl\angle_platform_impl.cc:52] Shader.cpp:771 (gl::Shader::resolveCompile): Compiler log: WARNING: 0:122: '/' : Divide by zero during constant folding
+WARNING: 0:132: '/' : Divide by zero during constant folding
+
+[0824/170524.593:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x4e64001cba00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/170524.675:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x4e64013d6e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/170525.197:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x4e64001cba00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/170525.226:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x4e64013d6e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[0824/170935.777:WARNING:ui\gl\angle_platform_impl.cc:52] Shader.cpp:771 (gl::Shader::resolveCompile): Compiler log: WARNING: 0:122: '/' : Divide by zero during constant folding
+WARNING: 0:132: '/' : Divide by zero during constant folding
+
+[0824/170935.860:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x30d404310800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/170935.971:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x30d404310e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/170936.497:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x30d404310800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/170936.536:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x30d404310e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[0824/171208.798:WARNING:ui\gl\angle_platform_impl.cc:52] Shader.cpp:771 (gl::Shader::resolveCompile): Compiler log: WARNING: 0:122: '/' : Divide by zero during constant folding
+WARNING: 0:132: '/' : Divide by zero during constant folding
+
+[0824/171208.852:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x3e7c010b6400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/171209.265:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x3e7c02f39400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/171209.329:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x3e7c010b6400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/171210.048:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x3e7c02f39400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[0824/174732.750:WARNING:ui\gl\angle_platform_impl.cc:52] Shader.cpp:771 (gl::Shader::resolveCompile): Compiler log: WARNING: 0:122: '/' : Divide by zero during constant folding
+WARNING: 0:132: '/' : Divide by zero during constant folding
+
+[0824/174732.788:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x2f14013d9e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/174733.107:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x2f1402ced000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/174733.154:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x2f14013d9e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/174733.615:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x2f1402ced000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[0824/174844.383:WARNING:ui\gl\angle_platform_impl.cc:52] Shader.cpp:771 (gl::Shader::resolveCompile): Compiler log: WARNING: 0:122: '/' : Divide by zero during constant folding
+WARNING: 0:132: '/' : Divide by zero during constant folding
+
+[0824/174844.398:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0xdc001c7400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/174844.667:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0xdc02f38000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/174844.709:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0xdc001c7400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/174845.203:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0xdc02f38000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[0824/175238.552:WARNING:ui\gl\angle_platform_impl.cc:52] Shader.cpp:771 (gl::Shader::resolveCompile): Compiler log: WARNING: 0:122: '/' : Divide by zero during constant folding
+WARNING: 0:132: '/' : Divide by zero during constant folding
+
+[0824/175238.606:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x3b2c03048400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/175239.040:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x3b2c03044e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/175239.100:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x3b2c03048400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/175239.786:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x3b2c03044e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[0824/175413.975:WARNING:ui\gl\angle_platform_impl.cc:52] Shader.cpp:771 (gl::Shader::resolveCompile): Compiler log: WARNING: 0:122: '/' : Divide by zero during constant folding
+WARNING: 0:132: '/' : Divide by zero during constant folding
+
+[0824/184037.757:WARNING:ui\gl\angle_platform_impl.cc:52] Shader.cpp:771 (gl::Shader::resolveCompile): Compiler log: WARNING: 0:122: '/' : Divide by zero during constant folding
+WARNING: 0:132: '/' : Divide by zero during constant folding
+
+[0824/184037.797:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x579c00f75400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/184038.148:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x579c001c6a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/184038.211:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x579c00f75400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0824/184038.749:ERROR:gpu\command_buffer\service\gl_utils.cc:430] [.WebGL-0x579c001c6a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)

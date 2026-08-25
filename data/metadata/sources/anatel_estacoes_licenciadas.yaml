@@ -1,0 +1,20 @@
+source_id: anatel_estacoes_licenciadas_public
+title: "Anatel — Outorga e Licenciamento: Estações Licenciadas (base Mosaico)"
+institutional_page: "https://dados.gov.br/dados/conjuntos-dados/outorga-e-licenciamento---estaes-licenciadas"
+public_listing_url: "https://www.anatel.gov.br/dadosabertos/paineis_de_dados/outorga_e_licenciamento/estacoes_licenciadas.zip"
+resource_used: "Estacoes_Banda_Larga_Fixa.csv (dentro do zip; único arquivo relevante para SCM)"
+format: csv (dentro de zip; separador ';'; encoding utf-8-sig)
+collected_at_utc: "2026-08-24T21:09:00Z"
+license: "Creative Commons Attribution"
+viability: full
+zip_sha256: "78cd99f19a00c6ccc4fccd3ee4299bfed60b6ab7540b4c097a7ea2e05d80b6cb"
+zip_size_bytes: 222145423
+rows_total_banda_larga_fixa: 7491
+rows_recorte_rj_nova_iguacu: 97
+cnpjs_unicos_recorte: 69
+limitations:
+  - "Zip contém 13 arquivos por serviço; apenas Estacoes_Banda_Larga_Fixa.csv é relevante para SCM (os demais são de outros serviços, alguns com 5+ GB, e não foram baixados/persistidos neste projeto)."
+  - "Status da Validade da Estação = 'Vencido' não implica irregularidade: reflete apenas expiração/atualização de licenciamento no snapshot Mosaico consultado."
+  - "Registro de estação não comprova cliente, prestação atual de serviço nem cobertura de rede."
+  - "Latitude/longitude representam a estação, não a área de cobertura nem endereço de clientes."
+  - "Cruzamento feito apenas por CNPJ completo exato contra legal_entity/declared_access; nenhuma correspondência por nome foi realizada."

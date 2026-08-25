@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "description": "Ordena trabalho humano; não altera a classificação regulatória.",
+  "factors": {
+    "high_risk_for_verification": 45,
+    "requires_regularization": 30,
+    "inconclusive": 20,
+    "apparent_conformity": 0,
+    "human_review_required": 15,
+    "critical_missing_data_each": 4,
+    "conflict_each": 12,
+    "stale_evidence": 8,
+    "synthetic_demo": 0
+  },
+  "bands": {"high": 60, "medium": 30, "routine": 0}
+}

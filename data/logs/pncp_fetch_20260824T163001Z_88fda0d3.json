@@ -1,0 +1,9 @@
+{
+  "run_id": "pncp-run:c89da981-d512-46fe-aa65-ebb288fda0d3",
+  "action": "fetch",
+  "status": "failed",
+  "category": "falha de conexão",
+  "error_type": "PncpConnectionError",
+  "message": "Falha de conexão com o PNCP.",
+  "snapshot_preserved": true
+}

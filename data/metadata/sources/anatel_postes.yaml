@@ -1,0 +1,21 @@
+source_id: anatel_postes_public
+title: "Anatel — listagem dos registros detidos de compartilhamento de infraestrutura"
+institutional_page: "https://www.gov.br/anatel/pt-br/dados/infraestrutura/coleta-de-dados-contratos-de-uso-de-postes"
+public_listing_url: "https://sistemas.anatel.gov.br/anexar-api/publico/anexos/download/70fe7a0fb838f42f40f89171d49b605c"
+layout_url: "https://sistemas.anatel.gov.br/anexar-api/publico/anexos/download/b7042a7bb928f62c3d002310bc16cbf9"
+format: xlsx
+sheet: "Contratos Conhecidos"
+page_published: "2025-12-01"
+page_last_modified: "2026-04-15"
+collected_at_utc: "2026-08-24T17:11:05Z"
+license: "Creative Commons Attribution-NoDerivatives 3.0 Unported"
+viability: partial
+sha256: "b680e7393788583a3ebb8fe94a5685e25f31b6ac9590bfe709b451603dd575fb"
+size_bytes: 553826
+rows: 9546
+limitations:
+  - "Sem município ou UF."
+  - "Sem número de contrato ou datas de vigência."
+  - "O ano do processo não equivale à data do contrato."
+  - "Nomes contêm caracteres de substituição no próprio arquivo de origem."
+  - "Registro não comprova ocupação física atual, cobertura ou irregularidade."

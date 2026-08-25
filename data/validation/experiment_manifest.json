@@ -1,0 +1,73 @@
+{
+  "experiment_id": "validation-competitive-2026-08-24",
+  "frozen_at_utc": "2026-08-24T21:08:24.577027+00:00",
+  "status": "protocol_frozen_before_human_review",
+  "code_state_sha256": "eed7ac91cf027c32ecaf7c2668471d5ba645f76fe040c7f60035079c9d395dbe",
+  "git_head": "HEAD",
+  "database_sha256": "110f10c0bbb96179154289e35368984a3f4cfd11bbd185bae0d0170c06e6fc6b",
+  "classifier_version": "connectivity-terms-2.0.0",
+  "positive_terms": [
+    "acesso a internet",
+    "provimento de internet",
+    "conexao a internet",
+    "link dedicado",
+    "circuito de dados",
+    "banda larga",
+    "servico de comunicacao multimidia",
+    "conectividade ip",
+    "transporte ip",
+    "servico continuado de internet",
+    "internet por fibra optica",
+    "fornecimento de internet",
+    "link de internet"
+  ],
+  "negative_terms": [
+    "aquisicao isolada de roteador",
+    "aquisicao de roteador",
+    "compra de roteador",
+    "compra de switch",
+    "cabeamento estruturado",
+    "computadores",
+    "manutencao de informatica",
+    "licenca de software",
+    "hospedagem",
+    "desenvolvimento de site",
+    "telefonia",
+    "consultoria",
+    "treinamento",
+    "publicidade",
+    "material de consumo",
+    "plataforma digital"
+  ],
+  "sampling_seed": 20260824,
+  "target_window_days": 60,
+  "collected_window_days": 1,
+  "collected_period": {
+    "start": "2026-01-26",
+    "end": "2026-01-26"
+  },
+  "compras_gov": {
+    "universe": 953,
+    "sample": 110,
+    "class_universe": {
+      "not_pertinent": 943,
+      "pertinent": 6,
+      "ambiguous": 4
+    },
+    "class_sample": {
+      "not_pertinent": 100,
+      "pertinent": 6,
+      "ambiguous": 4
+    },
+    "source_file": "data\\raw\\compras_gov\\comprasGOV-diario-VW_FT_PNCP_COMPRA-2026-01-26.csv",
+    "source_sha256": "617ebe3eb05bea2c5e4a64ab3508ed95810263ec742466ed88aae6c670a3a98b"
+  },
+  "postes": {
+    "universe": 1072,
+    "sample": 100,
+    "holders": 79
+  },
+  "time_study_cases": 20,
+  "human_review_status": "pending",
+  "second_reviewer_status": "pending"
+}

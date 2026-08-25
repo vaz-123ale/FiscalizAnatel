@@ -1,0 +1,9 @@
+{
+  "run_id": "pncp-run:c07b6427-d58c-4c2a-9796-98d139d9a01d",
+  "action": "fetch",
+  "status": "failed",
+  "category": "tempo limite",
+  "error_type": "PncpTimeoutError",
+  "message": "Tempo limite na consulta ao PNCP.",
+  "snapshot_preserved": true
+}

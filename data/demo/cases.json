@@ -1,0 +1,95 @@
+[
+  {
+    "case_id": "demo:A_coerente",
+    "fixture_id": "A_coerente",
+    "is_synthetic": true,
+    "company_name": "Empresa Fictícia Alfa Telecom",
+    "trade_name": "Alfa Fibra Demonstração",
+    "cnpj": "00.000.000/0000-00",
+    "cnpj_is_intentionally_invalid": true,
+    "municipality_code": "3304557",
+    "municipality_name": "Rio de Janeiro",
+    "period_start": "2025-01-01",
+    "period_end": "2026-06-01",
+    "main_reason": "Identidade, registro SCM e declaração mensal compatíveis no cenário simulado.",
+    "next_action": "Manter acompanhamento periódico.",
+    "context": {"authorization_found": true, "usable_identity": true, "identity_conflict": false, "latest_access_month": "2026-06-01", "source_latest_month": "2026-06-01", "access_month_count": 18, "access_gap_count": 0, "technical_source_available": false, "asn_found": null, "technical_resources_found": null},
+    "evidences": [
+      {"evidence_id":"demo-evidence:A:authorization","evidence_type":"scm_record","source_id":"demo_anatel_prestadoras","source_authority":"Anatel","source_category":"synthetic_demo","source_url":"https://www.gov.br/anatel/pt-br/regulado/outorga/lista-de-autorizados","reference_date":"2026-06-30","collected_at":"2026-08-24T12:00:00Z","observed_value":"Registro SCM simulado localizado","confidence":"high","freshness_status":"current_for_source","limitations":"Registro inteiramente sintético para demonstrar o fluxo.","is_synthetic":true},
+      {"evidence_id":"demo-evidence:A:access","evidence_type":"declared_access","source_id":"demo_anatel_acessos","source_authority":"Anatel","source_category":"synthetic_demo","source_url":"https://www.gov.br/anatel/pt-br/regulado/universalizacao/coletas-de-dados-de-acessos","reference_date":"2026-06-01","collected_at":"2026-08-24T12:00:00Z","observed_value":"1.240 acessos simulados no município","confidence":"high","freshness_status":"current_for_source","limitations":"Quantidade fictícia; não representa empresa real.","is_synthetic":true}
+    ],
+    "alternatives": ["Retificação posterior da declaração", "Mudança cadastral ainda não refletida"],
+    "regularization": []
+  },
+  {
+    "case_id": "demo:B_corrigivel",
+    "fixture_id": "B_corrigivel",
+    "is_synthetic": true,
+    "company_name": "Empresa Fictícia Beta Conectividade",
+    "trade_name": "BetaNet Demonstração",
+    "cnpj": "11.111.111/1111-11",
+    "cnpj_is_intentionally_invalid": true,
+    "municipality_code": "3303500",
+    "municipality_name": "Nova Iguaçu",
+    "period_start": "2025-01-01",
+    "period_end": "2026-06-01",
+    "main_reason": "Declaração mensal simulada está defasada diante da competência mais recente da fonte.",
+    "next_action": "Conferir e, se aplicável, atualizar a declaração de acessos no canal oficial.",
+    "context": {"authorization_found": true, "usable_identity": true, "identity_conflict": false, "latest_access_month": "2025-12-01", "source_latest_month": "2026-06-01", "access_month_count": 18, "access_gap_count": 0, "technical_source_available": false, "asn_found": null, "technical_resources_found": null, "objective_correctable_issue": true},
+    "evidences": [
+      {"evidence_id":"demo-evidence:B:authorization","evidence_type":"scm_record","source_id":"demo_anatel_prestadoras","source_authority":"Anatel","source_category":"synthetic_demo","source_url":"https://www.gov.br/anatel/pt-br/regulado/outorga/comunicacao-multimidia","reference_date":"2026-06-30","collected_at":"2026-08-24T12:00:00Z","observed_value":"Registro SCM simulado localizado","confidence":"high","freshness_status":"current_for_source","limitations":"Registro sintético.","is_synthetic":true},
+      {"evidence_id":"demo-evidence:B:access_gap","evidence_type":"declaration_freshness","source_id":"demo_anatel_acessos","source_authority":"Anatel","source_category":"synthetic_demo","source_url":"https://www.gov.br/anatel/pt-br/regulado/universalizacao/coletas-de-dados-de-acessos","reference_date":"2025-12-01","collected_at":"2026-08-24T12:00:00Z","observed_value":"Última declaração simulada: 12/2025; fonte disponível até 06/2026","confidence":"high","freshness_status":"stale","limitations":"Cenário didático; atraso não prova ausência de operação.","is_synthetic":true}
+    ],
+    "alternatives": ["Empresa sem operação no período", "Retificação ainda não publicada", "Alteração societária"],
+    "regularization": [
+      {"module":"Declaração de acessos","pending_issue":"Competências simuladas não localizadas","why":"A série declaratória está defasada em relação à fonte.","suggested_action":"Conferir as competências e corrigir ou justificar no sistema oficial, quando aplicável.","official_channel":"https://www.gov.br/anatel/pt-br/regulado/universalizacao/coletas-de-dados-de-acessos","normally_required":"Credenciais da prestadora e arquivos no leiaute vigente","status":"pending","legal_notice":"Confirmar requisitos e prazos diretamente com a Anatel."}
+    ]
+  },
+  {
+    "case_id": "demo:C_combinado",
+    "fixture_id": "C_combinado",
+    "is_synthetic": true,
+    "company_name": "Empresa Fictícia Gama Redes",
+    "trade_name": "Gama Internet Demonstração",
+    "cnpj": "22.222.222/2222-22",
+    "cnpj_is_intentionally_invalid": true,
+    "municipality_code": "3304557",
+    "municipality_name": "Rio de Janeiro",
+    "period_start": "2025-01-01",
+    "period_end": "2026-06-01",
+    "main_reason": "Duas fontes simuladas independentes combinam oferta pública e presença técnica; registro SCM não foi localizado no snapshot simulado.",
+    "next_action": "Revisão humana obrigatória e confirmação em fontes oficiais atualizadas.",
+    "context": {"authorization_found": false, "usable_identity": true, "identity_conflict": false, "latest_access_month": "2026-06-01", "source_latest_month": "2026-06-01", "access_month_count": 18, "access_gap_count": 0, "technical_source_available": true, "asn_found": true, "technical_resources_found": true, "technical_persistent_signal": true, "alternatives_resolved": true, "independent_persistent_signal_count": 2},
+    "evidences": [
+      {"evidence_id":"demo-evidence:C:offer","evidence_type":"public_offer","source_id":"demo_public_offer","source_authority":"Demonstração","source_category":"synthetic_demo","source_url":"https://example.invalid/gama-demonstracao","reference_date":"2026-06-15","collected_at":"2026-08-24T12:00:00Z","observed_value":"Página fictícia oferece plano de banda larga fixa","confidence":"medium","freshness_status":"current_for_source","limitations":"URL e conteúdo simulados; não representam oferta real.","is_synthetic":true},
+      {"evidence_id":"demo-evidence:C:snapshot","evidence_type":"authorization_lookup","source_id":"demo_anatel_prestadoras","source_authority":"Anatel","source_category":"synthetic_demo","source_url":"https://www.gov.br/anatel/pt-br/regulado/outorga/lista-de-autorizados","reference_date":"2026-06-30","collected_at":"2026-08-24T12:00:00Z","observed_value":"Registro SCM não localizado no snapshot simulado","confidence":"high","freshness_status":"current_for_source","limitations":"Ausência em snapshot não confirma irregularidade.","is_synthetic":true},
+      {"evidence_id":"demo-evidence:C:bgp","evidence_type":"bgp_observation","source_id":"demo_routeviews","source_authority":"RouteViews — cenário simulado","source_category":"synthetic_demo","source_url":"https://api.routeviews.org/docs/","reference_date":"2026-06-20","collected_at":"2026-08-24T12:00:00Z","observed_value":"AS64496 anuncia 192.0.2.0/24 em cenário de documentação","confidence":"medium","freshness_status":"current_for_source","limitations":"ASN e prefixo reservados; BGP não prova prestação comercial nem município.","is_synthetic":true}
+    ],
+    "alternatives": ["Atualização cadastral posterior", "Prestação por terceiro autorizado", "Mudança societária", "Erro na indicação inicial"],
+    "regularization": [
+      {"module":"Autorização SCM","pending_issue":"Registro não localizado no snapshot simulado","why":"O cenário combina indicação de oferta e sinal técnico, ambos sujeitos a confirmação.","suggested_action":"Confirmar enquadramento e eventual necessidade de autorização nos canais oficiais.","official_channel":"https://www.gov.br/anatel/pt-br/regulado/outorga/comunicacao-multimidia","normally_required":"Dados cadastrais e documentação indicada pela Anatel","status":"pending","legal_notice":"Não constitui parecer jurídico; confirmar exigências vigentes com a Anatel."}
+    ]
+  },
+  {
+    "case_id": "demo:D_ambiguo",
+    "fixture_id": "D_ambiguo",
+    "is_synthetic": true,
+    "company_name": "Empresa Fictícia Delta Internet",
+    "trade_name": "Delta Demonstração",
+    "cnpj": "33.333.333/3333-33",
+    "cnpj_is_intentionally_invalid": true,
+    "municipality_code": "3303500",
+    "municipality_name": "Nova Iguaçu",
+    "period_start": "2026-06-01",
+    "period_end": "2026-06-30",
+    "main_reason": "Nome comercial semelhante e ASN de terceiro não permitem confirmar a identidade.",
+    "next_action": "Solicitar informação que permita identificar o responsável jurídico.",
+    "context": {"authorization_found": false, "usable_identity": false, "identity_conflict": false, "latest_access_month": null, "source_latest_month": "2026-06-01", "access_month_count": 0, "access_gap_count": 0, "technical_source_available": true, "asn_found": false, "technical_resources_found": false, "unresolved_alternatives": true},
+    "evidences": [
+      {"evidence_id":"demo-evidence:D:name","evidence_type":"commercial_name","source_id":"demo_manual_indication","source_authority":"Indicação do analista — demonstração","source_category":"synthetic_demo","source_url":"https://example.invalid/delta-demonstracao","reference_date":"2026-06-10","collected_at":"2026-08-24T12:00:00Z","observed_value":"Nome comercial fictício sem CNPJ verificável","confidence":"low","freshness_status":"unknown","limitations":"Nome semelhante não confirma identidade.","is_synthetic":true},
+      {"evidence_id":"demo-evidence:D:third_party_asn","evidence_type":"third_party_asn","source_id":"demo_routeviews","source_authority":"RouteViews — cenário simulado","source_category":"synthetic_demo","source_url":"https://api.routeviews.org/docs/","reference_date":"2026-06-20","collected_at":"2026-08-24T12:00:00Z","observed_value":"AS64497 e 198.51.100.0/24 pertencem a terceiro no cenário","confidence":"medium","freshness_status":"current_for_source","limitations":"Infraestrutura de terceiro é compatível com trânsito legítimo.","is_synthetic":true}
+    ],
+    "alternatives": ["Uso de infraestrutura de terceiro", "Homônimo comercial", "CNPJ ainda não identificado", "Dado fora da competência"],
+    "regularization": []
+  }
+]
