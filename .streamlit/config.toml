@@ -6,9 +6,9 @@ secondaryBackgroundColor = "#ffffff"
 textColor = "#101828"
 borderColor = "#d8dee8"
 greenColor = "#1a8f56"
-orangeColor = "#d98f1e"
+orangeColor = "#9b6615"
 redColor = "#c73c3c"
-grayColor = "#828891"
+grayColor = "#6c727b"
 
 [theme.sidebar]
 backgroundColor = "#ffffff"
