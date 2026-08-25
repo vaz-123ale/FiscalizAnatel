@@ -53,18 +53,18 @@ repository = RadarRepository(DATABASE)
 rows = repository.radar_rows("fixture" if mode == "demo" else "real").copy()
 health = source_health_table(DATABASE, STATE_PATH)
 
+def _distinct_candidates(status: str | list[str]) -> int:
+    if rows.empty:
+        return 0
+    statuses = [status] if isinstance(status, str) else status
+    return int(rows.loc[rows["identity_status"].isin(statuses), "candidate_id"].nunique())
+
+
 summary = st.columns(5, border=True)
 summary[0].metric("Candidatos", rows["candidate_id"].nunique() if not rows.empty else 0)
-summary[1].metric(
-    "Identidades confirmadas",
-    int(rows["identity_status"].eq("confirmed").sum()) if not rows.empty else 0,
-)
-summary[2].metric(
-    "Ambíguas", int(rows["identity_status"].eq("ambiguous").sum()) if not rows.empty else 0
-)
-summary[3].metric(
-    "Sem identidade", int(rows["canonical_cnpj"].isna().sum()) if not rows.empty else 0
-)
+summary[1].metric("Identidades confirmadas", _distinct_candidates("confirmed"))
+summary[2].metric("Ambíguas", _distinct_candidates("ambiguous"))
+summary[3].metric("Sem identidade", _distinct_candidates(["not_located", "insufficient"]))
 summary[4].metric(
     "Fontes operacionais",
     sum(item["health"].startswith("disponível") for item in health)
