@@ -23,7 +23,7 @@ if not manifest_path.exists() or not metrics_path.exists():
 
 manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
 metrics = json.loads(metrics_path.read_text(encoding="utf-8"))
-if st.session_state.get("data_mode", "real") == "demo":
+if st.session_state.get("data_mode", "demo") == "demo":
     st.warning(
         "DEMONSTRAÇÃO — o protocolo é real, mas nenhuma métrica pendente "
         "é substituída por fixture.",

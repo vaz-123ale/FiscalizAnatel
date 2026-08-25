@@ -9,7 +9,7 @@ from fiscalizanatel.changes import ChangeService
 
 ROOT = Path(__file__).resolve().parents[2]
 service = ChangeService(ROOT / "data/changes.sqlite3")
-synthetic = st.session_state.get("data_mode") == "demo"
+synthetic = st.session_state.get("data_mode", "demo") == "demo"
 rows = service.list(synthetic=synthetic)
 st.title("Mudanças e alertas")
 st.caption(

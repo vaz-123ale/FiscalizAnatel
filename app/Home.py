@@ -23,7 +23,7 @@ st.logo(PROJECT_ROOT / "app/assets/fiscalizanatel-mark.svg", size="medium")
 
 st.session_state.setdefault("selected_case_id", None)
 st.session_state.setdefault("selected_case_mode", "real")
-st.session_state.setdefault("data_mode", "real")
+st.session_state.setdefault("data_mode", "demo")
 st.session_state.setdefault("selected_context", None)
 
 with st.sidebar:

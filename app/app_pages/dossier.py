@@ -48,7 +48,7 @@ if not case_id:
         st.switch_page("app_pages/queue.py")
     st.stop()
 
-mode = st.session_state.get("selected_case_mode", st.session_state.get("data_mode", "real"))
+mode = st.session_state.get("selected_case_mode", st.session_state.get("data_mode", "demo"))
 try:
     case = cached_operational_case(mode, str(case_id), database_revision())
 except (KeyError, ValueError, TypeError):

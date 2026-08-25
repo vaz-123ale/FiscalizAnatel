@@ -9,7 +9,7 @@ from fiscalizanatel.radar.repository import RadarRepository
 
 st.title("Grafo de vínculos")
 st.write("Uma visão pequena das relações persistidas, focada em uma pessoa jurídica.")
-mode = "fixture" if st.session_state.get("data_mode") == "demo" else "real"
+mode = "real" if st.session_state.get("data_mode", "demo") == "real" else "fixture"
 rows = RadarRepository(DATABASE).radar_rows(mode)
 if rows.empty:
     st.info("Ainda não há candidatos reais no Radar.")

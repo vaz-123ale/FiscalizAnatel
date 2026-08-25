@@ -13,7 +13,7 @@ from fiscalizanatel.citizen import CitizenObservationService
 from fiscalizanatel.reviews.service import current_review_states
 
 ROOT = Path(__file__).resolve().parents[2]
-mode = st.session_state.get("data_mode", "real")
+mode = st.session_state.get("data_mode", "demo")
 st.title("Impacto operacional")
 st.caption("Métricas observadas e denominadores explícitos; nenhuma economia de horas é presumida.")
 

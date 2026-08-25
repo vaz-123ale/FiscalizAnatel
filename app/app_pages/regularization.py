@@ -8,7 +8,7 @@ case_id = st.session_state.get("selected_case_id")
 if not case_id:
     st.info("Abra primeiro um caso na fila de triagem.")
     st.stop()
-mode = st.session_state.get("selected_case_mode", st.session_state.get("data_mode", "real"))
+mode = st.session_state.get("selected_case_mode", st.session_state.get("data_mode", "demo"))
 case = cached_operational_case(mode, str(case_id), database_revision())
 
 if case["is_synthetic"]:

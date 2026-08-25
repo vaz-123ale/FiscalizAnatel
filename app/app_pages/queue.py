@@ -13,7 +13,7 @@ st.caption(
     "Prioridade define ordem de trabalho; não representa culpa ou probabilidade de infração."
 )
 require_database()
-mode = st.session_state.get("data_mode", "real")
+mode = st.session_state.get("data_mode", "demo")
 queue = cached_operational_queue(mode, database_revision()).copy()
 queue["priority_label"] = queue.apply(
     lambda row: (

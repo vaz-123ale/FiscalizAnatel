@@ -16,7 +16,7 @@ SERVICE = CitizenObservationService(
 )
 st.title("Moderação de observações")
 st.warning("Modo local de demonstração · sem autenticação pública · revisão humana obrigatória")
-synthetic = st.session_state.get("data_mode") == "demo"
+synthetic = st.session_state.get("data_mode", "demo") == "demo"
 metrics = SERVICE.metrics(synthetic=synthetic)
 cols = st.columns(5)
 for col, label, key in zip(

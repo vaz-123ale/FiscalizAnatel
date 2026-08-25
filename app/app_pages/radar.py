@@ -35,7 +35,7 @@ def source_label(row: pd.Series) -> str:
     return "Fixture sintética"
 
 
-mode = st.session_state.get("data_mode", "real")
+mode = st.session_state.get("data_mode", "demo")
 st.title("Radar externo")
 st.caption(
     "Sinais públicos para verificação humana; descoberta não constitui conclusão regulatória."
